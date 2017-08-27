@@ -11,3 +11,6 @@ RULES:
 9. If this is your first night at FIGHT CLUB, you HAVE to fight.
 10. Have a disagreement with another brother? Work it out verbally.
 
+This here site is about getting into [[straight edge|perfect form]], not being some [[bourgeoisie|softie]], about facing some ''[[realities]]'', not courting around for the corporate swill you're getting everyday at the buffet called Planet America.
+
+Aim for something a little higher.  Aim high for the [[enlightened warrior]].
