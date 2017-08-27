@@ -4,7 +4,7 @@ So, most people in the G20 are prostituting* the future of the planet Earth, the
 * bourgeois comforts, like Arby's Roast Beef and chic McNuggets [~2 hrs per day],
 * wasting time sleeping/vids/smoking dope [~8 hrs per day]
 * looking elite as possible, while accomplishing ''practically'' nothing [8 hrs per day],
-* needle medicines to eradicate such "deadly" diseases such as MUMPS (babyvoice: "do ne hav ne mumps?), MEASLES, and the FLU,
+* needle medicine to eradicate such "deadly" diseases such as MUMPS (babyvoice: "do ne hav ne mumps?), MEASLES, and the FLU,
 * cool gadgetry or slick cars [2 hrs per day] that they don't know how to repair or build, and otherwise just
 * sucking dick for Planet America [endless growth 24/7].
 
