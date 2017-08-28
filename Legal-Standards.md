@@ -1,0 +1,1 @@
+Legal standards must be held to the highest degree.  That means no sloppiness.  Generally speaking, you no good to anyone when you are behind bars -- HOWEVER, use the opportunity to enlightened the underprivileged.  Teach them their rights, how to represent themselves, tips for surviving until trial, and how to make sure you're not in a fake courtroom.
