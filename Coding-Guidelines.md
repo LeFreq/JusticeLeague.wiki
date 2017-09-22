@@ -1,4 +1,4 @@
-Project ideas should be written up with a title, description, implementation, and suggestions for use.  The first two are mandatory.  
+Project ideas should be written up with a title, description, implementation, and suggestions for use.  The first two are mandatory.  If you're not sure how to implement an idea, start a project.
 
 Titles should be of the kind that you might engrave on an ink stamp.  The initial word "PROJECT" is already implied in the title and shouldn't be included.   So project names like [PROJECT] "SEED BOMB", like "IRAQI FREEDOM".  Avoid names on which you can't deliver like "GLOBAL LIBERATION" or "TANTRIC MASTER".  If you can deliver on them, you're awesome.
 
