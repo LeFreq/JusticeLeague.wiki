@@ -3,3 +3,4 @@
 * [[Social Interactivity]]
 * [[Legal Standards|Legal]]
 * [[Resources]]
+* [[Credits]]
