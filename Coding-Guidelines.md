@@ -8,4 +8,4 @@ Implementation can include electronic schematics, gifs of drawings for how to im
 
 Suggestions section is for maximizing the utility to other friends of the cause (in Spanish: revolución).  Video taping, contacting the press, "customer" and location strategies, and things to do after project finish.
 
-Minimize heavy use of "creative" fonts and superfluous pictures.  Projects never use the word "I".  Because there isn't an "i" in T.E.A.M.:  To Exemplify All Mayhem.
+Minimize heavy use of "creative" fonts and superfluous pictures.  Projects never use the word "I".  Because there isn't an "i" in T.E.A.M.:  To Exemplify All Mischief.
