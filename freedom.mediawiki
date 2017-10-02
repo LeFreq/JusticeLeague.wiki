@@ -11,4 +11,5 @@ RULES:
 # No destruction of this property.  No modifications without talking to the HEAD.
 # Water catchment must be maintained for TOILETS (check at sink), otherwise use the compost buckets.
 # Keep your food production going
+# No taking from my music collection.  It is for the enlightenment of the other potential black shirts.
 # Washing machines are located at XXX
