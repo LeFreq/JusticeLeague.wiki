@@ -1,20 +1,15 @@
-[[STUB]] This material from Carlos Casteneda from don Juan, a Yaqui indian sorcerer.  It needs to be rewritten with the greater knowledge about the human soul.
+[[STUB]] This material is derived from Carlos Casteneda via don Juan, a Yaqui indian sorcerer.  It has been rewritten.
 
-Impeccibility is the expression of human perfection within the world.  This perfection is composed of six elements that interplay with one another. Five of them are called the attributes of warriorship: control, discipline, forbearance, timing, and will. They pertain to the world of the warrior who is fighting to lose self-importance. The sixth element, which is perhaps the most important of all, pertains to the outside world and is called the [[the Bully|petty tyrant]].
+Impeccibility is the expression of human perfection within the world.  
 
-Usually, only four attributes are played. The fifth, will, is always saved for an ultimate confrontation, when warriors are facing the firing squad, so to speak.
+The attainment of impeccibility happens after mastering perception and tackling several obstacles of the self:  fear, false clarity (ego), and lust of power. Conquering your fear develops your '''discipline'''.  Conquering your ego, develops your '''control'''.  And lastly, after conquering the lust of power, you acquire perfect '''timing'''.  
 
-Will belongs to another sphere, the Unknown. The other four belong to the Known, exactly where the petty tyrants are lodged. In fact, what turns human beings into petty tyrants is precisely the obsessive manipulation of the known.
+Control and discipline are like a dam behind which everything is pooled during your path of enlightenment. Timing is the gate in the dam.  Providence sets up who will win.
 
-Four attributes are all that is needed to deal with the worst of petty tyrants, provided, of course, that a petty tyrant has been found. The petty tyrant is the outside element, the one we cannot control and the element that is perhaps the most important of them all. The warrior who stumbles on a petty tyrant is a lucky one. You're fortunate if you come upon one in your path, because if you don't you have to go out and look for one.
+The chances of perfecting these things in a single lifetime are miniscule -- few people ever get to the level of the President, for example.  So there is a fourth element that can be drawn upon:  the [[the Bully|petty tyrant]].  The other three are internal obstacles.  The petty tyrant is the outside element -- the one we cannot control and the element that is perhaps the most important of all for facing this world. The warrior who stumbles upon a petty tyrant is a lucky one. You're fortunate if you come upon one in your path, because if you don't, you have to go out and look for one.
 
-If seers can hold their own in facing petty tyrants, they can certainly face the unknown with impunity, and then they can even stand the presence of the unknowable.
+Usually, the three attributes mentioned are played, because most interactions just aren't that significant to the Spirit. However, there is a fourth, special, one that don Juan called "will" which I will call "providence". It is always saved for the ultimate confrontation, when warriors are facing the firing squad, so to speak.  One can't force it because that puts one back in the sphere of the Known.  Hence one of the items on the path of the [[Enlightned Warrior]] is '''patience'''.
 
-To gather all the information while they are beating you up is called '''discipline'''. A perfect petty tyrant has no redeeming feature.
+Will or Providence belongs to another sphere, the Unknown. The other three belong to the Known, exactly where the petty tyrants are lodged. In fact, what turns human beings into petty tyrants is precisely the obsessive manipulation of the known.  A perfect petty tyrant has no redeeming feature.
 
-'''Forbearance''' is to wait patiently--no rush, no anxiety--a simple, joyful holding back of what is due.
-A warrior knows that he is waiting and what he is waiting for. Right there is the great joy of warriorship.
-
-  '''Timing''' is the quality that governs the release of all that is held back. Control, discipline, and forbearance are like a dam behind which everything is pooled. Timing is the gate in the dam.
-
-These quotes from the Fire from Within, by Carlos Casteneda.
+If people can hold their own in facing petty tyrants, then they can face the Unknown with impunity, and then they can even stand the presence of the unknowable.
