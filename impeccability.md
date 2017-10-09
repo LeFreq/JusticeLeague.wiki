@@ -1,3 +1,5 @@
+[[STUB]] This material from Carlos Casteneda from don Juan, a Yaqui indian sorcerer.  It needs to be rewritten with the greater knowledge about the human soul.
+
 Impeccibility is the expression of human perfection within the world.  This perfection is composed of six elements that interplay with one another. Five of them are called the attributes of warriorship: control, discipline, forbearance, timing, and will. They pertain to the world of the warrior who is fighting to lose self-importance. The sixth element, which is perhaps the most important of all, pertains to the outside world and is called the [[the Bully|petty tyrant]].
 
 Usually, only four attributes are played. The fifth, will, is always saved for an ultimate confrontation, when warriors are facing the firing squad, so to speak.
