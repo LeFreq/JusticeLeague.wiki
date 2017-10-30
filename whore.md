@@ -1,7 +1,7 @@
 So, most people in the G20 are prostituting* the future of the planet Earth, their bodies, and children`s bodies, and their country to such causes as:
 
-* big-screen TV programming w/500 channels of bullshit and nonsense [~4 hrs a day 7/365],
-* bourgeois comforts, like Arby's Roast Beef and chic McNuggets [~2 hrs per day],
+* big-screen TV programming w/500 channels of horseshit [~4 hrs a day 7/365],
+* bourgeois comforts, like Arby's Roast Beef and chicken McNuggets [~2 hrs per day],
 * wasting time sleeping/vids/smoking dope [~8 hrs per day]
 * looking elite as possible, while accomplishing ''practically'' nothing [8 hrs per day],
 * needle medicine to eradicate such "deadly" diseases such as MUMPS, MEASLES, and the FLU,
