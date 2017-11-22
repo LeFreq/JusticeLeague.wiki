@@ -13,4 +13,4 @@ It's not an easy question.  It's been a nexus of conflict for millennia.  Some B
 
 In order to answer the question yourself, and not fall prey to your own ego and self-delusion (remember nearly all of the Western world is trapped in it), you may need to take a little stroll down [[reality|reality lane]].
 
-See also [[mastery of force]].
+See also [[mastery of form]].
