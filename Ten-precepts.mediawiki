@@ -1,10 +1,10 @@
 Here's an attempt to interpret the mind of the Buddha from the crown of Man:
-#Life exists.
+#[[Fight club|Life]] exists.
 #Life requires life.
 #The way to keep life is to give equal life.
 #If the way to life is to give equal life, then one does not look to take without need.
 #If one only takes in need, and leaves what one does not, one can stay perceptive and aware to all else.
-#As one stays aware, one can serve one's karma.
+#As one stays aware, one can serve one's [[karma]].
 #As one serves one's karma, then the world is improved and the karmas of others are assisted.
 #As all karmas resolve, then the world moves closer to peace.
 #As the world moves closer to peace, then the world becomes more aware.
@@ -16,3 +16,7 @@ My personal take:
 #Minimize your needs so you can be 
 #open to something larger than yourself, then
 #fill the void.
+----
+See also:
+* [[power]]
+* [[Mastery of Form]]
