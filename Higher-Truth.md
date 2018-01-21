@@ -6,7 +6,7 @@ These patterns are placed in the "Snide Guide"s.
 
 Snide Guide for Leadership:  truth & respect + the four ...
 Programming:  Computer & Purpose + divide/conquer/encapsulate/optimize + NameFu/LogicNinja/ModularityDojo/AikidoGate + Efficiency/cognitive _/etc/etc
-Martial arts:  Respect & Mastery of Chi + Bushido-earth/Karate-air/KungFu-water/Aikido-s + control/discipline/
+Martial arts:  Mastery of Chi & Respect + Bushido-earth/Karate-air/KungFu-water/Aikido-s + control/discipline/
 Buddha, Lao Tsu, Confucius, Zen
-Mastery of Impeccibility: Feng Shui, 
+Mastery of Impeccibility: Power & Mutual Respect, Feng Shui, 
 Government:  Liberty & Justice, Executive/Legislative/Judicial/Press, 
