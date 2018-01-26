@@ -7,6 +7,20 @@ These patterns are placed in the "Snide Guide"s.
 Snide Guide for Leadership:  truth & respect + the four ...
 Programming:  Computer & Purpose + divide/conquer/encapsulate/optimize + NameFu/LogicNinja/ModularityDojo/AikidoGate + Efficiency/cognitive _/etc/etc
 Martial arts:  Mastery of Chi & Respect + Bushido-earth/Karate-air/KungFu-water/Aikido-s + control/discipline/
-Buddha, Lao Tsu, Confucius, Zen
+
+#control - confucious - karate - "government
+#discipline - buddhism - shaolin kung fu- calm
+#forebearance - taoism - bushido - "penalities" - justice
+#timing - zen - aikido - culture - rawfoodcuisine
+
+#zen
+#buddhism
+#confucious
+#taoism
+Buddha-Shaolin Kung Fu - [[Ten Precepts|Life Requires Life]], 
+Lao Tsu/Tao Te Ching - Zen - Aikido, 
+Confucius, 
+Zen
+
 Mastery of Impeccibility: Power & Mutual Respect, Feng Shui, 
 Government:  Liberty & Justice, Executive/Legislative/Judicial/Press, 
