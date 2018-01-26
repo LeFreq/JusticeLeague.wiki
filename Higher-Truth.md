@@ -8,10 +8,10 @@ Snide Guide for Leadership:  truth & respect + the four ...
 Programming:  Computer & Purpose + divide/conquer/encapsulate/optimize + NameFu/LogicNinja/ModularityDojo/AikidoGate + Efficiency/cognitive _/etc/etc
 Martial arts:  Mastery of Chi & Respect + Bushido-earth/Karate-air/KungFu-water/Aikido-s + control/discipline/
 
-#control - confucious - karate - "government"
-#discipline - buddhism - shaolin kung fu- calm
-#forebearance - taoism - bushido - "penalities" - justice
-#timing - zen - aikido - culture - rawfoodcuisine
+#control -- buddhism -- shaolin [[kung fu]] -- calm
+#discipline -- confucious -- [[karate]] -- government
+#[[forebearance]] -- taoism -- [[bushido]] -- penalities -- justice
+#[[timing]] -- zen -- [[aikido]] -- culture -- rawfoodcuisine
 
 #zen
 #buddhism
