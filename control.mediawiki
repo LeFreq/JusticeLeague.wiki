@@ -1,6 +1,10 @@
+'''Control''' allows you to balance many tasks at once.  This requires "removing all that is unnecessary"<sup>1</sup>.
+
 So a few foundations for learning:
 
 # stay aware
 # learn as you go
 # assemble and integrate your knowledge
 # [[mastery of form|perfect form]] towards mastery:  cleanliness of the mind, expressions of the body.
+----
+<sup>1</sup>Carlos Castaneda, "Separate Reality"
