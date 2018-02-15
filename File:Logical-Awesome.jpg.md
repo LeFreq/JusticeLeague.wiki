@@ -1,0 +1,1 @@
+![](https://www.google.com/imgres?imgurl=http%3A%2F%2Flogicalawesome.com%2Flogical_awesome.jpg&imgrefurl=http%3A%2F%2Flogicalawesome.com%2F&docid=5PSN07qZAwzRsM&tbnid=_cPnXaGqtwoNPM%3A&vet=10ahUKEwjQxvPz0abZAhVW1IMKHQAkBhIQMwg9KAAwAA..i&w=750&h=600&client=firefox-b-1&bih=966&biw=1920&q=logical%20awesome%20spock&ved=0ahUKEwjQxvPz0abZAhVW1IMKHQAkBhIQMwg9KAAwAA&iact=mrc&uact=8)
