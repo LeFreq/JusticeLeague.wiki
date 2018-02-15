@@ -1,1 +1,1 @@
-![logical awesome](https://goo.gl/images/np4qNH)
+![logical awesome](http://logicalawesome.com/logical_awesome.jpg)
