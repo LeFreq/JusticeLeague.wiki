@@ -16,4 +16,4 @@ You move to the next step:  entering the battlezone and failing.  [[Step #3]]:  
 ----
 Prior [[Step #1|step]].
 ----
-'''Sleeper''' n.: A covert agent placed in a target country or organization holding no immediate mission, but acting or "sleeping" as a potential asset if or until ''activated''. 
+'''Sleeper''' (n.): A covert agent placed in a target country or organization holding no immediate mission, but acting or "sleeping" as a potential asset if/until ''activated''. 
