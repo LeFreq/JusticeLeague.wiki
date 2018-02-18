@@ -1,6 +1,6 @@
-'''Control''' allows you to balance many tasks at once.  This requires [[STEP #1|removing all that is unnecessary]]<sup>1</sup>.  But you must also keep that which is necessary.  Like Maslow's hierarchy of need, you must have the physical security of the body:  food, [[shelter]], [[clothing|warmth]].
-
-So a few foundations for learning:
+'''Control''' allows you to balance many tasks at once.  This requires [[STEP #1|removing all that is unnecessary]]<sup>1</sup>.  But you must also keep that which is necessary.  Like Maslow's hierarchy of need, you must have the physical security of the body:  food, [[shelter]], [[clothing|warmth]].  You don't need to become an ascetic.
+----
+A few foundations for learning:
 
 # stay aware
 # learn as you go
