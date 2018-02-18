@@ -6,4 +6,8 @@
 * Lao Tsu
 * Buddha
 * Jesus
+* Richard Feynmann
+* Alan Turing
+* Gregory Chaitin
+* John von Neumann
 * etc.
