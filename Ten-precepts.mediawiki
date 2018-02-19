@@ -22,6 +22,13 @@ My personal take:
 #open to something larger than yourself, then
 #fill the void.
 ----
+Value is represented by money (when it's working correctly and not printed mindlessly).
+
+Money leaves via investment.
+Experience creates more value.
+Money -> Investment -> Experience -> Growth -> money
+
+----
 See also:
 * [[power]]
 * [[Mastery of Form]]
