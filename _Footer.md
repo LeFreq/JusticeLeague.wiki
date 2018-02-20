@@ -1,1 +1,1 @@
-Category: Nerd Corps
+Category: Straight Edge
