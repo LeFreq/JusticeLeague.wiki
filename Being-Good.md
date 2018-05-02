@@ -5,3 +5,5 @@ First, like in D&D, you should know that there is chaotic good and there is lawf
 The issue of what is right and compassionate isn't easy.  The world is rife with misplaced compassion posing as goodness, but what if that person is responsible for killing a child?  One must have a higher power or be on the Journey of Knowledge of Genesis chapter 3 to come even close.
 
 Remember that.
+
+Also, when sucking the cock, NEVER use the teeth.
