@@ -6,4 +6,4 @@ The issue of what is right and compassionate isn't easy.  The world is rife with
 
 Remember that.
 
-Also, when sucking the cock, NEVER use the teeth.
+Also, when sucking the cock, NEVER use the teeth.  Otherwise, it's not technique, it's about the love you have for it.
