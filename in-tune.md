@@ -1,0 +1,1 @@
+The enlightened warrior doesn't even shit.  Her diet is so pure, that she will turn it all into living force.  Grok THAT.
