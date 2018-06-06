@@ -4,3 +4,4 @@ there are four keys to making enlightenment work:
 * detachment
 * paying your way
 
+EDITOR'S NOTE:  Please rename this.
