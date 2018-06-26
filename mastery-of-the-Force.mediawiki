@@ -1,6 +1,8 @@
 There are 4 masteries to become a Jedi:
 
-#Mastery of Attention:  How do you give your attention?
-#Mastery of Knowledge:  What do you know?
-#Mastery of Virtue:  Who are you?
-#Mastery of Intent: How do you direct your [[power]]?
+#Mastery of [[Attention]]:  How do you give your attention?
+#Mastery of [[Knowledge]]:  What do you know?
+#Mastery of [[Virtue]]:  Who are you?
+#Mastery of [[Intent]]: How do you direct your [[power]]?
+
+All of these serve and channel '''the Force'''.
