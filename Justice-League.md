@@ -4,4 +4,4 @@ Remember the Justice League of Marvel Comics or Saturday Morning Cartoons?  Who 
 
 Without someone fighting for Justice, there's no meaning to the world.  Everything is awash in post-modern relativism and confusions.
 
-It's a "League" because there's no [[leadership|leader]] of it.  Consider it the head of Anonymous.
+It's a "League" because there's no [[leadership|leader]] of it.  Consider it the head of [[Anonymous]].
