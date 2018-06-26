@@ -13,7 +13,7 @@ RULES:
 # If someone says "stop", goes limp, or taps out the fight is over.
 # Only two guys to a fight.  (Women, too.)
 # One fight at a time.
-# No shirts, no shoes, no weapons of any kind.
+# No shirts, no shoes, [[straight-edge|no weapons] of any kind.
 # Fights will go on as long as they have to.
 # You are not your job. You fight as MEN, not colonals, hotel managers, not barkeeps, nor busboys.
 # If this is your first night at FIGHT CLUB, you HAVE to fight.
