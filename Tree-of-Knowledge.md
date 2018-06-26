@@ -1,0 +1,1 @@
+'''Knowledge''' is representation of the world.  A map of the territory of reality.
