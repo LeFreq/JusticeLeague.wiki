@@ -1,3 +1,0 @@
-These days everyone wants your attention.  '''Attention''' is the beginning of the mind.  It is a desired quantity by advertisers/business owners and power mongers, as well as teachers and people in distress.
-
-Your attention can go to either dissipating your power or collecting it.  Light entering the eyes collects attention and the power of the Force.  Distractions dissipate it.  So the Jedi acolyte must master their attention -- the center-point of their mind.
