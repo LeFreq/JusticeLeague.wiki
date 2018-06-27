@@ -1,1 +1,1 @@
-![Logo](http://www.amazon.com/UR-Impressions-LLC-Inspired-Sticker/dp/B01N4K268R/ref=sr_1_11?ie=UTF8&qid=1530113539&sr=8-11&keywords=jedi+decal)
+![Logo](https://images-na.ssl-images-amazon.com/images/I/51n8+4ahP1L._AC_US200_.jpg)
