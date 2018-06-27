@@ -1,1 +1,1 @@
-![Logo](http:://www.amazon.com/Star-Wars-Order-Vinyl-Decal/dp/B01ENSX9W0&docid=SK1J9lV_r6b6gM&tbnid=pVp_FyjbL4ncHM%3A&vet=10ahUKEwjDm4eOkvTbAhVMxYMKHa7JDGMQMwjiASgDMAM..i&w=1012&h=1024&bih=974&biw=1920&q=jedi%20logo&ved=0ahUKEwjDm4eOkvTbAhVMxYMKHa7JDGMQMwjiASgDMAM&iact=mrc&uact=8)
+![Logo](http:://www.amazon.com/Star-Wars-Order-Vinyl-Decal/dp/B01ENSX9W0&docid=SK1J9lV_r6b6gM&tbnid=pVp_FyjbL4ncHM:&vet=10ahUKEwjDm4eOkvTbAhVMxYMKHa7JDGMQMwjiASgDMAM..i&w=1012&h=1024&bih=974&biw=1920&q=jedi_logo&ved=0ahUKEwjDm4eOkvTbAhVMxYMKHa7JDGMQMwjiASgDMAM&iact=mrc&uact=8)
