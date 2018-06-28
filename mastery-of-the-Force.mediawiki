@@ -10,7 +10,7 @@ There are 4 masteries to become a Jedi:
 All of these serve and channel the Force and the highest goals of life.
 
 Additional aids:
-*Attire
-*Weapon
-*Fellowship
-*Diet
+*[[Attire]] -- currently out-of-context
+*[[Weapon]]
+*[[Fellowship]]
+*[[Diet]]
