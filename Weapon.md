@@ -1,0 +1,3 @@
+The pure warrior makes his or her own weapon.  They never rely on the tools and power of the State to do it, for they are always in harmony with the Force -- the power that transcends all men, including themselves.  By making their own, including the tools they need to make their own, they are assured that the Force is one with them, also.
+
+When the State becomes enlightened, then weapons won't be needed.
