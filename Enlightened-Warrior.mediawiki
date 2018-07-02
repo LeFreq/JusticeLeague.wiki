@@ -32,7 +32,7 @@ So you've made your decision.  You must remember that the war is with yourself a
 Once you reign victorious, move onto [[Plans]].  OR if you are of the Asian race:
 
 The Enlightened Warrior has four masteries:
-# '''Mastery of Dreaming''':  imagining the world, seven doors to mastery
-# '''Mastery of Stalking''':  mastering him/herself, four attributes + 1
-# '''Mastery of Knowledge''':  accumulating and synthesizing experience into greater [[order]]
-# '''Mastery of Awareness''':  outer perception, inner perception.
+# '''Mastery of [[Dreaming]]''':  imagining the world, seven doors to mastery
+# '''Mastery of [[Stalking]]''':  mastering him/herself, four attributes + 1
+# '''Mastery of [[Knowledge]]''':  accumulating and synthesizing experience into greater [[order]]
+# '''Mastery of [[Awareness]]''':  outer perception, inner perception.
