@@ -7,19 +7,13 @@ Jedi '''principles''':
 # Serve the principles of State.<br>
 # Serve the weakened.
 
-The Jedi Order know that order ''itself'' must grow in the universe to avoid the entropy, so accepts some conflict.<br>
+The Jedi Order know that order ''itself'' must grow in the universe to avoid the entropy, so accepts some conflict that new.  Dark Side<br>
 
-Jedi principles, in-tension [[STUB]]:
-* -1 minimize interference -- ''laissez-faire''.  Leave things as you found them.
-* 1 but serve the innocent: '''aid'''
-* 1 serve the state
-* -1 as the State serves the highest principles
-*involve oneself when order is at stake
-* 1 Waste nothing vs. 
-* -1 optimize use of resources
-Asian:
-* -1, hold your power
-* 1, but live, exercising your power judiciously., live
+Internally, the Jedi holds these forces, in-tension:
+*  Leave things as you found them, but serve the innocent: '''aid'''
+* Serve the state, but put the highest principles first
+* Optimize use of resources, but waste nothing
+* hold your power, but live, exercising your power judiciously.
 
 
 There are 4 masteries to become a Jedi:
