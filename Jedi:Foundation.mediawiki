@@ -10,10 +10,10 @@ Jedi '''principles''':
 The Jedi Order know that order ''itself'' must grow in the universe to avoid the entropy, so accepts some conflict that new.  Dark Side<br>
 
 Internally, the Jedi holds these forces, in-tension:
-*  Leave things as you found them, but serve the innocent: '''aid'''
-* Serve the state, but put the highest principles first
-* Optimize use of resources, but waste nothing
-* hold your power, but live, exercising your power judiciously.
+* '''Leave things'' as you found them, but serve the innocent.
+* '''Serve''' the state, but put the highest principles first
+* '''Optimize''' use of resources, but waste nothing
+* '''Hold''' your power, but live, exercising your power judiciously.
 
 
 There are 4 masteries to become a Jedi:
