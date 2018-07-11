@@ -1,7 +1,7 @@
 [[logo]]
 
 *[[Jedi:Foundation|Principles and Masteries]]
-*[[Jedi:Crown|Paths and Ideals]]
+*[[Jedi:Paths and Ideals]]
 *[[Jedi:Downtime|Downtime]]
 *[[Jedi:FAQ]]
 
