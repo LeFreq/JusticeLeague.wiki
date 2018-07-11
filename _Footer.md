@@ -1,1 +1,1 @@
-Category: Straight Edge
+Category: Justice League
