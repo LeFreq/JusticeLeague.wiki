@@ -8,3 +8,5 @@ There are 4 masteries to become a Jedi:
 #Mastery of [[the Force|Force]]: How do you direct your [[power]]?
 
 All of these serve and channel the Force and the highest goals of life.
+
+[[Jedi:Principles and Masteries]]
