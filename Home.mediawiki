@@ -10,7 +10,7 @@ RULES:
 
 # You do not talk about [[Jedi Order|FIGHT CLUB]].
 # You do not talk about [[martial arts|fight club]].
-# If someone says "stop", goes limp, or taps out the fight is over.
+# If someone says "[[chi|stop]]", goes limp, or taps out the fight is over.
 # Only two guys to a fight.  (Women, too.)
 # One fight at a time.
 # No shirts, no shoes, [[straight-edge|no weapons]] of any kind.
