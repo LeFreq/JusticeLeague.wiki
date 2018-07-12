@@ -1,4 +1,3 @@
-As it originates from a transcendental system of order, "the Force" is capitalized. Yet, since disorder is the norm, this order depends on a primordial source of energy called chaos. Untold eons ago, the forces of Good sorted this order into light and darkness so that we can have the world that we know. People who are in harmony with the Force use this energy to create other kinds of order, like Law. Or, like the forward movement of a gas-powered automobile. 
 ----
 The Force powers the world.  The Force animates consciousness.  The Force eventually kills you.  The Force is also Life.
 
