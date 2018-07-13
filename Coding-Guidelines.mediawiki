@@ -2,7 +2,7 @@ Theme song:  [http://www.youtube.com/watch?v=smwR21SDqEY The Rhythm Divine]
 
 Project ideas should be written up with a title, description, implementation, and suggestions for use.  The first two are mandatory.  If you're not sure how to implement an idea, start a project.
 
-Titles should be of the kind that you might engrave on an ink stamp.  The initial word "PROJECT" is already implied in the title and shouldn't be included.   So project names like [PROJECT] "SEED BOMB", like "IRAQI FREEDOM".  Avoid names on which you can't deliver like "GLOBAL LIBERATION" or "TANTRIC MASTER". 
+Titles should be of the kind that you might engrave on an ink stamp.  The initial word "PROJECT" is already implied in the title and shouldn't be included.   So no project names like "PROJECT SEED BOMB", just "SEED BOMB".  Avoid names on which you can't deliver like "GLOBAL LIBERATION" or "TANTRIC MASTER". 
 
 Project description should be abstract prose written to give a quick idea of the concept and enticed the reader into the happy places the reader will be led if they follow the guidelines.
 
