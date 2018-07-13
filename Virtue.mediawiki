@@ -10,8 +10,8 @@ A name is conferred to their apprentices to retain an imprint of their master, f
 
 They must SPEND any inherited wealthfrom their apprentices on equipment or other things the market produces.  In other words, the Jedi is not allowed to accumulate wealth -- that is their trade with the Public for the ability to kill without oversight.
 
-Without virtue, order turns into oppression.  Virtue develops the heart, mind, and soul to new levels of Being.  Mastery of Virtue is one of the four corners to [[mastery of the Force|being a Jedi]].
-
+Without virtue, order turns into oppression.  Virtue develops the heart, mind, and soul to new levels of Being.  Mastery of Virtue is one of the [[Jedi:Principles and Masteries|four corners]] to [[mastery of the Force|being a Jedi]].
+----
 The Catholics list the virtues/vices thus:
 *Faith/lust
 *Hope/envy,  
