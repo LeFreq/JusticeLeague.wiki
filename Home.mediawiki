@@ -15,7 +15,7 @@ RULES:
 # One fight at a time.
 # No shirts, no shoes, [[straight-edge|no weapons]] of any kind.
 # Fights will [[stress| go on]] as long as they have to.
-# You are not your job. You fight as [[Jedi|MEN]], not lieutenants, hotel managers, not barkeeps, nor busboys.
+# You are not your job. You fight as MEN, not lieutenants, hotel managers, not barkeeps, nor busboys.
 # Have a disagreement with another brother? [[impeccability|Work it out verbally]].
 # If this is your first night at FIGHT CLUB, [[freedom|you HAVE to fight]].
 
