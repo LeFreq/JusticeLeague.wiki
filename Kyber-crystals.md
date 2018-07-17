@@ -1,0 +1,1 @@
+Kyber crystals, or '''diamonds''', are unique objects where Time is stopped and [[the Force]] has no presence.  As such it is a storage medium for the Force itself and carries great potential energy.
