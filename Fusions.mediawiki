@@ -2,8 +2,8 @@
 *Defused (was awesome, now spent):
 *Confused (thinks itself awesome):
 *Refused (not even under consideration):
-
-*Infused:  hackerspaces.org
+<br>
+*Infused:  wiki.hackerspaces.org
 *Confused:  the hackerspaces listed on hackerspaces.org
 *Defused:  noisebridge and sudoroom
 *Refused:  javascript and HTML5.
