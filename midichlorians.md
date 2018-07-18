@@ -1,0 +1,3 @@
+Okay, might as well...
+
+Whatever their chemical makeup, the midichlorians are the source of what Casteneda's don Juan called "silent knowledge".  They connect one to the soul of the [[Jedi]] Order.  
