@@ -5,5 +5,5 @@
 <br>
 *Infused:  wiki.hackerspaces.org
 *Confused:  the hackerspaces listed on hackerspaces.org
-*Defused:  noisebridge and sudoroom
+*Defused:  noisebridge, NYC resistor(?) and sudoroom.
 *Refused:  javascript and HTML5.
