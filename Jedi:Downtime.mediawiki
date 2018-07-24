@@ -8,7 +8,8 @@ Example pastimes-industry:
 * mastering a musical instrument, 
 *gardening-cooking, 
 * geometrical engineering (kite building, 3d modelling);  
-* what else...?
+* politics
+* reading
 
 ..but not:
 * [[Jedi:talking|barbershop quartets]] or other entertainment:  
