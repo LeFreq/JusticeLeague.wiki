@@ -17,3 +17,4 @@ RULES:
 # Keep your food production going, reminder #2.
 # No taking from my music collection.  It is for the enlightenment of the other potential black shirts.
 # Washing machines are located at floor XXX
+# Do not remove this list.
