@@ -14,6 +14,6 @@ RULES:
 # No lights on at night, except in the DARKROOM,
 # No destruction of this property.  No modifications without talking to the HEAD.
 # Water catchment must be maintained for TOILETS (check at sink), otherwise use the compost buckets.
-# Keep your food production going
+# Keep your food production going, reminder #2.
 # No taking from my music collection.  It is for the enlightenment of the other potential black shirts.
-# Washing machines are located at XXX
+# Washing machines are located at floor XXX
