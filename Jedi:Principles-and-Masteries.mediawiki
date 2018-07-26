@@ -26,7 +26,7 @@ Finally, there are 4 masteries in becoming a Jedi:
 #Mastery of [[Virtue]]:  Who are you?
 #Mastery of [[power|Force]]: How do you direct power?
 
-All of these serve and channel the Force and inform one's [[Jedi:Paths and Ideals|personal daily path]].
+All of these serve and channel the Force and inform one's [[Jedi:Paths and Ideals|personal, daily path]].
 ----
 See also:
 *[[Jedi:Paths and Ideals]]
