@@ -11,7 +11,7 @@ RULES:
 # You do not talk about [[PLAN|fight club]].
 # You do not TALK about [[Jedi Order|FIGHT CLUB]].
 # If someone says "[[chi|stop]]", goes limp, or taps out the fight is over.
-# Only two guys to a fight.  (Women, too.)
+# [http://metagovernment.org/wiki/Novus_Ordo_Seclorum Only] two guys to a fight.  (Women, too.)
 # [[straight-edge|One]] fight at a time.
 # No shirts, no shoes, [[weapon|no weapons]] of any kind.
 # Fights will [[stress| go on]] as long as they have to.
