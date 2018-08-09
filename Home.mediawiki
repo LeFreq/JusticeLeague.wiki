@@ -15,7 +15,7 @@ RULES:
 # If someone says "[[chi|stop]]", goes limp, or taps out the fight is over.
 # [http://metagovernment.org/wiki/Novus_Ordo_Seclorum Only] two guys to a fight.  (Women, too.)
 # [[straight-edge|One]] fight at a time.
-# No shirts, no shoes, [[weapon|no weapons]] of any kind.
+# No shirts, no shoes, [[weapons|no weapons]] of any kind.
 # Fights will [[stress| go on]] as long as they have to.
 # You are not your job. You fight as MEN, not lieutenants, hotel managers, not barkeeps, nor busboys.
 # Have a disagreement with another brother? [[impeccability|Work it out verbally]].
