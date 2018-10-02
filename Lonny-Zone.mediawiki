@@ -16,7 +16,7 @@ On the "watch-list":
 * books of non-engineering related material (shelves of fantasy books, Japanese pornography/hentai).
 *[[D&D]] and [[dice|paraphernalia]] (probably not $50 figurines)
 * non-vetted micro-controller boards (vetted list pending, but Parallax BASIC Stamp, Xylix FPGA are secured).
-* Anything [[jabbascript|web programming]] related (beyond HTML 2.0)
+* Anything [[jabbascript|web programming]] related (beyond HTML 3.0 and Java itself)
 * Chess and Go are fine, Settlers of Catan, Parcheesi, Backgammon... probably not.
 * Art.... be ''very'' suspicious of anyone claiming to do art.  Consider it crafting.  But learning to make pigment:  good.  That's something engineers would do, you see.
 * collections of nearly any kind, beyond exemplars, except as already noted otherwise (in other words: baseball cards, coin collections, dolls <strike>AS I SAID</strike>)
