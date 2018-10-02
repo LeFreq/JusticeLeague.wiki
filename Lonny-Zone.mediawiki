@@ -12,10 +12,10 @@ This page is for the diehard nerds.  Not the coffeeshop fakers, not the [[Jabbas
 * [[Martial arts|Fighting]]:  the nerd historically is target of abuse, hence _
 * [[Healthy Obsessions]]:  Technical reference manuals for PDP-11, better engine designs, radio power needs, math tables, etc...
 
-Semi-healthy obsessions (on the "watch-list"):
+On the "watch-list":
 * books of non-engineering related material (shelves of fantasy books, Japanese pornography/hentai).
 *[[D&D]] and [[dice|paraphernalia]] (probably not $50 figurines)
-* non-vetted micro-controller boards (vetted list pending, but Parallax BASIC Stamp is secured).
+* non-vetted micro-controller boards (vetted list pending, but Parallax BASIC Stamp, Xylix FPGA are secured).
 * Anything [[jabbascript|web programming]] related (beyond HTML 2.0)
 * Chess and Go are fine, Settlers of Catan, Parcheesi, Backgammon... probably not.
 * Art.... be ''very'' suspicious of anyone claiming to do art.  Consider it crafting.  But learning to make pigment:  good.  That's something engineers would do, you see.
