@@ -8,7 +8,7 @@ Every Jedi should have a simple, but potent, motto that sums up the rules they l
 
 The Jedi is a specialist, in individual, but not an army grunt.  S/He doesn't report to anybody, there is no chief among the Jedi, only the masters themselves -- and they don't accept followers.  The Apprentice isn't considered a follower in order to distinguish the Jedi from a cult.  For the purpose of the Order is to create masters, not followers.
 
-Keeping an [[disciple|apprentice]] helps the Jedi develop their fellowship, for the must master the apprentice, too. 
+Keeping an [[disciples|apprentice]] helps the Jedi develop their fellowship, for the must master the apprentice, too. 
 
 Since the Jedi is not a mercenary for hire, Jedi help each other.  A Jedi should never refuse to host another -- it would imply that you have slacked at maintaining your relationship to the Force (->embarrassed) or have abandoned it completely (->betrayal).
 
