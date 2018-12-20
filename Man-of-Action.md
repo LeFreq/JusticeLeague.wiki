@@ -1,1 +1,0 @@
-The Man of Action is the person who doesn't merely contemplate life, but has [[Man of Knowledge|already contemplated it]] and can no act with abandon, sure of themselves, prepared to be wrong, but usually not.
