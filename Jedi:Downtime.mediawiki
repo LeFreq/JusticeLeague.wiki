@@ -3,14 +3,17 @@ The world isn't always in crisis or in need of the Jedi, so the [[Jedi]] either 
 Each has a past-time or industry they select that perfectly suits their temperament.  This allows the diversion necessary to prevent obsessions that can build from excessive self-reflection.
 
 Example pastimes-industry:
-*mathematics,
-* cultivating bonsai trees, 
+*mathematics
+* cultivating bonsai trees 
 * textiles
-* mastering a musical instrument, 
+* mastering a musical instrument
 *gardening-cooking, 
-* geometrical engineering (kite building, 3d modelling);  
-* politics
+* geometrical engineering (from kites to 3d modelling);  
+* politics as science
 * reading
+* tuning engines
+* architecture
+* drawing
 
 ..but not:
 * [[Jedi:talking|barbershop quartets]] or other entertainment:  
