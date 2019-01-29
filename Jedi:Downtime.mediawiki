@@ -12,12 +12,13 @@ Example pastimes-industry:
 * politics as science
 * reading
 * tuning engines
+* computer programming
 * architecture
 * drawing
 
 ..but not:
 * [[Jedi:talking|barbershop quartets]] or other entertainment:  
-* football or other excessive excercises.
+* football or other excessive exercises.
 * dice games or other gambling (the Jedi does not tempt the Spirit).
 * media criticism
 
