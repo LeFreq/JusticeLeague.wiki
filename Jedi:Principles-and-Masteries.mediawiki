@@ -24,7 +24,7 @@ Finally, there are 4 masteries in becoming a Jedi:
 #Mastery of [[Knowledge]]:  What do you know? Knowledge will both broaden your options and limit you.
 #Mastery of [[Attention]]:  Attention is the currency of global dynamics.  How do you parcel your attention?  
 #Mastery of [[Virtue]]:  Who are you?  Your actions will define you.
-#Mastery of [[power|Force]]: How do you use power?  Either you will defeat power or will defeat you.
+#Mastery of [[power|Force]]: How do you use power?  Either you will defeat power or it will defeat you.
 
 All of these serve and channel the Force and inform one's [[Jedi:Paths and Ideals|personal, daily path]].
 ----
