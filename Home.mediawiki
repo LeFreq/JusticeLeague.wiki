@@ -12,7 +12,7 @@ RULES:
 # You do not talk about [[fight club]].
 # You do not TALK about [[PLAN|FIGHT CLUB]].
 # If someone says "stop", goes limp, or taps out the fight is over.
-# [http://metagovernment.org/wiki/Novus_Ordo_Seclorum Only] two guys to a fight.  (Women, too.)
+# [http://metagovernment.org/wiki/Novus_Ordo_Seclorum Only] two women to a fight.  (Guys, too.)
 # [[straight-edge|One]] fight at a time.
 # No shirts, no shoes, [[weapons|no weapons]] of any kind.
 # Fights will [[stress| go on]] as long as they have to.
