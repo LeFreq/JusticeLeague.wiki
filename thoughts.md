@@ -1,0 +1,1 @@
+there are two distinct states of being (distinct from work mode):  looking around and self-examination.   Looking around involves assessing your world, while the latter involves assessing yourself.
