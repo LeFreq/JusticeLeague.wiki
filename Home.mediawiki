@@ -16,7 +16,7 @@ RULES:
 # [[straight-edge|One]] fight at a time.
 # No shirts (guys), no shoes, [[weapons|no weapons]] of any kind.
 # Fights will [[stress| go on]] as long as they have to.
-# You are not your job. You fight as MEN (or women), not lieutenants, hotel managers, not barkeeps, nor busboys.
+# You are not your job. You fight as MEN (women), not lieutenants, hotel managers, not barkeeps, nor busboys<g>.
 # Have a disagreement with another brother? Work it out verbally.
 # If this is your first night at FIGHT CLUB, you HAVE to fight.
 
