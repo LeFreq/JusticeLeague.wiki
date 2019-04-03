@@ -1,4 +1,4 @@
-'''[[Jedi:Downtime|Safety Net]]:'''
+'''Safety Net:'''
 
 What if you fail on the path of the Jedi?  Since there is no safety net for the Jedi, they must be continuously perfecting themselves.  If you're not committed, you'll need something to fall back on.  An elite skill that can get you immediate relief in the economic or social system.
 
@@ -7,4 +7,5 @@ What if you fail on the path of the Jedi?  Since there is no safety net for the 
 * How to live minimally without high maintainance
 * Finding food and shelter wherever you are.
 
+[[Jedi:Downtime]]
 [[Jedi Academy]]
