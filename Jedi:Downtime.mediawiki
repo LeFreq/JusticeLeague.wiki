@@ -15,6 +15,7 @@ Example pastimes-industry:
 * computer programming
 * architecture
 * drawing
+* teaching an apprentice
 
 ..but not:
 * [[Jedi:talking|barbershop quartets]] or other entertainment:  
@@ -23,3 +24,5 @@ Example pastimes-industry:
 * media criticism
 
 (The master does not expend their [[chi]] without serving the [[Jedi:paths and ideals|four Spirits]].)
+
+When the master is retired, they no longer use the term "Knight", they are simply a Jedi Master.
