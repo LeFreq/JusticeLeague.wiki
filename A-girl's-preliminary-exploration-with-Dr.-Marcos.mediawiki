@@ -5,3 +5,5 @@ there are four keys to making enlightenment work:
 * paying your way
 
 EDITOR'S NOTE:  Please rename this.
+----
+The reason why the Jedi doesn't allows anyone to be a Jedi is twofold:  the Light side has to choose them and the Dark Side has to allow them.  The dark side has accounts to settle, and the light side has to present the potential to the Jedi.  
