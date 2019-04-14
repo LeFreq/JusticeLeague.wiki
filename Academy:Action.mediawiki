@@ -1,6 +1,6 @@
 '''Action'''
 
-Everyday, one affects the world, whether mindfully or not.  The Jedi Knight masters their relationship to the world, so learn the affects of each move that they make.  Like the butterfly affect, each move can have large unintended consequences, but the Jedi learn to read the universe and see their actions rebound from it.
+Everyday, one affects the world, whether mindfully or not.  The Jedi Knight masters their relationship to the world, so learns the affects of each move that they make.  Like the butterfly effect, each move can have large unintended consequences, but the Jedi learn to read the universe and see their actions rebound from it.  For the Jedi, the butterfly effect comes back immediately.
 
 * When to stay still, when to act
 * When to use force, when to direct
