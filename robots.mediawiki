@@ -27,3 +27,5 @@ Uses of robots in a healthy society:
 # Construction aids:  hazardous areas, construction preparation
 # Health aids:  emergency aids, hospice care
 # Space development:  builders
+
+Ergo, you don't build a robot to fetch you a beer.
