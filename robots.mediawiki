@@ -8,13 +8,7 @@ Like R2D2, have 4 audio codes:  hi, low (for binary 1 and 0, respectively) and r
 
 They have a low-power mode which keeps power only for listening for voice activation.
 
-Rules for Robots:
-#human life preservation
-#self-presevation, except when it conflicts with #1
-#follow orders, except when it conflicts with #1 ior #2.
-#discern the goals being attempted by others and report them to your owner, except as it conflicts with #1, #2, or #3.
-
-Each robot must have a unique name and respond when asked for it.
+Each robot must have a unique name and respond when asked for it. See also [[Laws of Robotics]].
 
 There are three other tones for encoding map or location data (so as to be parsable by humans), giving X, Y and elevation data.  Encode these with a fundamental frequency (X) + harmonic for the Y axis.  Elevation data could be a third harmonic or some other carrier wave (Sine, square, triangle, sawtooth, spike).  The Y axis will be necessarily less amplitude than the X.
 
