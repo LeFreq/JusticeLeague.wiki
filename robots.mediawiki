@@ -24,4 +24,4 @@ Uses of robots in a healthy society:
 
 Ergo, you don't build a robot to fetch you a beer.
 
-In the future, products are made to last and contains a scannable barcode or RFID or graph key that identifies what the object is.  This is useable by droid culture for both owners and other droids to assist each other.
+In the future, products are made to last and contains a scannable barcode or RFID or graph key that identifies what the object is.  This is useable by droid culture for both owners and other droids to assist each other.  Every object, besides food or other perishables, has such a code.  Doors can use this code to track inventories of what passes through them or is contained within their boundaries.
