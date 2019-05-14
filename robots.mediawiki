@@ -23,3 +23,5 @@ Uses of robots in a healthy society:
 # Space development:  builders
 
 Ergo, you don't build a robot to fetch you a beer.
+
+In the future, products are made to last and contains a scannable barcode or RFID or graph key that identifies what the object is.  This is useable by droid culture for both owners and other droids to assist each other.
