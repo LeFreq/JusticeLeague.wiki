@@ -1,0 +1,1 @@
+The dragon is not the enemy.  The dragon is simply the challenge to find greater things.  You could say the dragon is your own darkness.  Squash the darkness and you squash yourself, becoming less, not greater.
