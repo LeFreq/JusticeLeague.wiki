@@ -27,10 +27,12 @@ The in-game Academy wouldn't get people to become full Jedi, but will introduce 
 
 Consider a 7-day curriculum for the kids; where parents are given homework assignments by the Jedi Master each day to deploy and engage their outer world -- moving it closer to the future.
 
-7 Days (each day employing the 5 elements):
+7 Days (each day employing the 4 Masteries of the Jedi (brokendown into 5 elements above)):
 # Preparing the Body: 
+## Awareness: 
 ## Calisthenics
-## Diet
+## Knowledge: Diet
+## Virtue:
 # Preparing the Mind
 ## Clearing the slate
 ## Empowerment tools for the mind
