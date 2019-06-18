@@ -1,14 +1,13 @@
-Building solutions:
+Building solutions (asset management, architecture, personnel flows and congregation):
 
-Just like the body, there is room for hierarchies.  Such structures should be built predicated on the presence of those with the wisdom to elevate or knowledge to protect that which is underneath it.
+Just like the body, there is room for hierarchies.  Such structures should be built predicated on the presence of those with the wisdom to elevate or knowledge to protect whatsoever is underneath it.
 
-Every item is inventoried in the system.
+Every item is inventoried in the system.  Every individual has an identification, a clearance level, and is generally noted upon entrance into and exit outof a room by the facility.  Robots can track individual items by random "spotting" to track LastKnownLocation (LKL).  This 
 
 Robots can fetch items with proper clearance.
 
 The system can be queried with the proper clearance.
 
-Every individual has an identification, a clearance level, and 
 Every machine state within the building is tracked: lifts, door positions, environmental controls (for machines in space), energy-consuming equipment (ovens and incinerators, trash compactors, etc.),
 
 Lighting was controlled based on time of day, but could be controlled by motion detection and identification from in and out sensors.
