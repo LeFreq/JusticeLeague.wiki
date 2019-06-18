@@ -37,11 +37,12 @@ Consider a 7-day curriculum for the kids; where parents are given homework assig
 ## Clearing the slate
 ## Empowerment tools for the mind
 # Challenge and Lesson
-## Senario 1: Bully comes up with 4 others beside her
+## Senario 1: Bully comes up with 4 others beside her 
+## Scene: out and about
 ## run:  no
 ## fight:  no
 # Preparing the Body 2
 # Preparing the Mind 2
 # Challenge and Lesson 2
-# Parent, boss, teacher asks you to do something
+## Parent, boss, teacher asks you to do something
 # Wrap up and review
