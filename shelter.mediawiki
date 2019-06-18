@@ -3,3 +3,7 @@ What does the minimalist need for their shelter?
 fellows
 bunks
 foods
+----
+Hackerlofts:
+
+Every room with more than 20 items that move in/out a month, needs a trashcan, a small whiteboard posted on the wall, and probably a utility drawer.
