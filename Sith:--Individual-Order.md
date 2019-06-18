@@ -8,7 +8,7 @@ Such device gives:
 
 This removes messy or noisy pockets (getting rid of ID, keys, business cards, credit cards), provides easy means of locating individuals, and allows individuals to build a informal and formal network.
 
-RSS standard (should) allow a contact entry for transfer.
+RSS standard (should) allow a "contact" type.
 ----
 
 Ebola is caused by when you try to remove/cure all viruses.
