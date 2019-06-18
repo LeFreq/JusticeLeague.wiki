@@ -1,0 +1,1 @@
+Individuals should carry on their persons at all times an "ID", such device gives identification, credit transfer authority (to and from), and contact listing/log.
