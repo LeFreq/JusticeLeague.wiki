@@ -1,4 +1,4 @@
 *[[STEP #1|infiltration]]
-*[[STE{ #2|exploration]]
+*[[STEP #2|exploration]]
 *[[STEP #3|penetration]]
 *[[STEP #4|saturation]]
