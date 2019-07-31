@@ -20,7 +20,7 @@ Robots can be made to communicate more efficiently than humans, like R<sup>2</su
 
 ;;Like R2D2;;, have 4 audio codes:  hi, low (for binary 1 and 0, respectively) and rising, falling (for communicating to humans "affirm/towards" or "decline/away/question?").  The latter two are for humans to get feedback from the robot, while the first two are the binary coded messages to each other.
 
-Implementing these codes creates the first real cyborgs, as they have the ability to communicate, not just do work.  These shall be called R1 units.
+Implementing these codes creates the second wave of robots -- the ability to communicate.  These shall be called R2 units.
 
 They have a low-power mode which keeps power only for listening for voice activation.
 
