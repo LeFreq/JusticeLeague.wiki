@@ -18,7 +18,9 @@ A variant of Asimov's Laws are employed, so that they are not able to intentiona
 
 Robots can be made to communicate more efficiently than humans, like R<sup>2</sup>D2 -- no redundancy, perfect accuracy, clear audio from electronics.  Human then can be challenged to learn this language.
 
-Like R2D2, have 4 audio codes:  hi, low (for binary 1 and 0, respectively) and rising, falling (for communicating to humans "affirm/towards" or "decline/away/question?").  The latter two are for humans to get feedback from the robot, while the first two are the binary coded messages to each other.
+;;Like R2D2;;, have 4 audio codes:  hi, low (for binary 1 and 0, respectively) and rising, falling (for communicating to humans "affirm/towards" or "decline/away/question?").  The latter two are for humans to get feedback from the robot, while the first two are the binary coded messages to each other.
+
+Implementing these codes creates the first real cyborgs, as they have the ability to communicate, not just do work.  These shall be called R1 units.
 
 They have a low-power mode which keeps power only for listening for voice activation.
 
