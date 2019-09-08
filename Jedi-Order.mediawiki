@@ -14,7 +14,7 @@ The Jedi Order are not mercenaries for hire.  They institute order by higher wis
 
 They don't [[weapons|carry]] a weapon, except to be more available to the Universe for whatever purpose may be called for -- to demonstrate their personal dedication.  They have no vendetta nor personal mission, so any use of items beyond their person is [[martial arts|an expression of the Force]] itself. 
 
-The Force Be With You,
+The Force Be With You,<br>
 Beth Allusis
 
 You may find more here about the [[Jedi]][http://youtu.be/nOr0na6mKJQ ...]
