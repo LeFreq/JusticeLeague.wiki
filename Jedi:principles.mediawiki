@@ -1,8 +1,9 @@
-Jedi keep these principles
+[[Jedi:Principles and Masteries|It was said]] that the Jedi keep these principles:
 
 # Minimize interference. 
 # Serve the principles of State.
 # Serve innocents in need.
+Aren't these contradictory?  How does an apprentice handle these?
 
 == Crucibles ==
 
@@ -28,7 +29,7 @@ How the Jedi answer these dilemmas defines the Jedi herself.
 That creates four foci:  Humanity, Civilization, Nature, GOD.  How will you relate to these personal and impersonal forces?  How you move in between these things defines who you are -- at each moment, for each will remember the choice.
 
 == Conclusion==
-Defeat the first enemy and you become a [[Buddhist master]].
-Defeat the second enemy and you become a master of the [[martial arts]].
+Defeat the first enemy and you become a [[Buddhist master]].<br>
+Defeat the second enemy and you become a master of the [[martial arts]].<br>
 Both, and you have become a Jedi and are now on the path to fulfilling the desires of [[the Force]].
 
