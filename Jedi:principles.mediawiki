@@ -1,3 +1,5 @@
+Snide Guide version.
+
 [[Jedi:Principles and Masteries|It was said]] that the Jedi keep these principles:
 
 # Minimize interference. 
