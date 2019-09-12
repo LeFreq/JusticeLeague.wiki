@@ -1,5 +1,7 @@
 INTERNAL USE ONLY (voice comp)
 
+Not really a battery, as there's only 10 questions, but..
+
 # (INT philosophy test) What is the purpose of life?
 # (CON motivation) Why are you here?
 # (PTY ) What are you experiences with GOD, the Force, or the transcendental?
