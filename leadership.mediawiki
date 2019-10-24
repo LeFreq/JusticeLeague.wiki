@@ -29,8 +29,8 @@ There are four masteries to perfect yourself.  A good leader doesn't shy away fr
 
 *'''The Decision-Maker''':  Being Decisive vs. Keeping Attentive
 *'''Perfect-Delegator''':  Pushing the River vs. Going with the Flow
-*'''Mastery-of-Data''':  Elite Data Maven vs. Avoiding Extraneous Noise
-*'''Purity-of-Purpose''':  Personal Accomplishments vs. Making Community Success
+*'''Mastery-of-Data''':  Data Drilling Precision vs. Avoiding Extraneous Noise
+*'''Purity-of-Purpose''':  Your Personal Accomplishments vs. Making Community Successes
 
 A word of advice from this nascent field:  without good data you can't lead, but you also have to learn how to extract knowledge from all of your information sources, otherwise it will distract you.  No amount of "data mining" software can do it for you.   You have to climb the pyramid of data:information:knowledge:wisdom.  There's plenty of advice on all of the others.
 
