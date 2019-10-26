@@ -2,6 +2,8 @@ Original Ten Amendments: The Bill of Rights
 Passed by Congress September 25, 1789.
 Ratified December 15, 1791.
 
+NOTE:  UNVERIFIED
+
 Amendment I
 Freedoms, Petitions, Assembly
 
