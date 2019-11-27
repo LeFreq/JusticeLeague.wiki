@@ -2,7 +2,7 @@ Being good is a tricky thing.  Do you think you know the difference between Good
 
 First, like in D&D, you should know that there is chaotic good and there is lawful good.  "Chaotic good" means that you are fighting the system in place to create a greater good.  "Lawful good" means that you are entering the system to move it to greater good.
 
-The issue of what is right and compassionate isn't easy.  The world is rife with misplaced compassion posing as goodness, but what if that person is responsible for killing a child?  One must have a higher power or be on the Journey of Knowledge of Genesis chapter 3 to come even close.
+The issue of what is right and compassionate isn't easy.  The world is rife with misplaced compassion posing as goodness, but what if that person is responsible for killing a child?  One must have a higher power or be on the Journey of Knowledge to come even close.
 
 Remember that.
 
