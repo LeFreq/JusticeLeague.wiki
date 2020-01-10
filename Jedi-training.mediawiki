@@ -19,6 +19,8 @@ A master may find a worthy apprentice and fight them, engaging them masterfully,
 ----
 The master knows the ancient properties of the eyes, motion, and ears and can use them to ease sophistry.
 ----
+The Jedi master watches for events that show movements in the Force (say tanks going through a city), and moves with equal intensity to counter-balance things or to protect their higher interests at stake. 
+----
 TODO:  There should be a hand sign for Jedi so that they can communicate without words to confer a "blessing" to others and wish them well on their way.  Something akin to "may the Force be with you" 
 ----
 See also [[Jedi:Initiation]].
