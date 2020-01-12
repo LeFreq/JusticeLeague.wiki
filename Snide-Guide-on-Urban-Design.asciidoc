@@ -1,1 +1,26 @@
-test
+Awesome.  You're ready to make cities that are boon to the planet instead of a curse.  Cities that are made for humans and not just the marketplace.  Thank you.
+
+==Enemies==
+There are two enemies for city design:
+* '''Myopia''':  You needed a new stadium, eh?  Great, but now the streets are clogged, businesses are gentrifying, and no one likes you but the hobnobbing "elite".  Hidden blow:  your city looks like a jigsaw puzzle from 5 different sets that were cut from the same jig design.  OOPs:  you laid down new streets, but now there's no room for bike and other transit because you didn't see from high enough perch.
+* '''Cost Overruns''':  You tried to be a visioneer, but now you can't afford it because you don't have the value generation in other sectors to pay for it.   OOPS:  the city administration building lays ''half''-done because you don't have the money to finish it.
+
+==Allies==
+
+Architecture:  large buildings vs. interconnected smaller structures
+Human similarities: 
+Human differences:  diversity vs. 
+Peoples willingness to work for your city
+Natural Resources:
+Terrain
+Interconnectedness to other cities
+
+==Building your vision ==
+
+Invest for the future.  Your city is probably going to last for centuries. Build for it now, because the main input costs are probably constant.  On the other hand, consider your nearby options and whether you need to build at all.
+
+Good architecture mates with the terrain, not the other way around.
+----
+See also:
+* [[Snide Guide to Farming]]
+* [[leadership|Snide Guide to Leadership]]
