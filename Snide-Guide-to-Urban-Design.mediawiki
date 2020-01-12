@@ -7,19 +7,16 @@ There are two enemies for city design:
 
 ==Allies==
 
-Architecture:  large buildings vs. interconnected smaller structures
-Human similarities: 
-Human differences:  diversity vs. 
-Peoples willingness to work for your city
-Natural Resources:
-Terrain
-Interconnectedness to other cities
+*Architecture:  large buildings vs. interconnected smaller structures
+*Societal Mores:  Traffic Flows vs. traffic stops
+* Government:  Human differences vs. human similarities 
+* Natural Resources: Terrain vs. Civil Engineering. 
 
 ==Building your vision ==
 
 Invest for the future.  Your city is probably going to last for centuries. Build for it now, because the main input costs are probably constant.  On the other hand, consider your nearby options and whether you need to build at all.
 
-Good architecture mates with the terrain, not the other way around.
+Good architecture mates with the terrain, not the other way around.  But good engineering can trump inconvenient terrain.
 ----
 See also:
 * [[Snide Guide to Farming]]
