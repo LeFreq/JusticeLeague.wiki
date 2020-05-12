@@ -6,7 +6,7 @@ Members are known within the org as a color.  Different colors, of course, mean 
 * Yellow:  healing, logos, paraphenalia
 * Green:  scouting out new recruits
 * Blue:  self-sufficiency methods, research
-* Purple:  methods/engineering/
+* Purple:  methods/engineerings
 
 Members will be referred to by their color name, plus the number of their membership.  Like green24:  the 24th member of FC and sorted into the group to find new members.
 ----
