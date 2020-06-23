@@ -5,3 +5,5 @@ The soul partly breaks whenever it can't parse something it sees/hears.  So the 
 To stay on top of what is going one must learn to watch all of the information sources that are real.  It could be political or something else.  Things like entertainment happenings can also be telling you something about what the public is learning, even if pathological.
 
 Note dysfunctions, like horror, in the general population.  Something is already sick.
+
+If you want to be aware of things, you have to <disentangle> yourself from everything.  Everything is in a battle of energy.
