@@ -6,4 +6,4 @@ To stay on top of what is going one must learn to watch all of the information s
 
 Note dysfunctions, like horror fetishes, child abuse and adverse emotional responses, sexual excess in the general population.  Something is already sick.
 
-If you want to be aware of things, you have to disentangle yourself from everything.  Everything is in a battle of energy.
+If you want to be aware of things, you have to disentangle yourself from everything.  Everything is in a battle of energy.  
