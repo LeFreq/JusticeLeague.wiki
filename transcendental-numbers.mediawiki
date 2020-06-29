@@ -1,0 +1,10 @@
+A transcendental number is definitive:  it defines a domain while transcending it.
+
+*The number 1 is transcendental in Q.
+*The symbol pi is transcendental in A.
+*The transcendental number e transcendental in R.
+*The transcendental number i in C.
+
+0 is the meaningful intersection between R and C.
+1 is the meaningful intersection between A and Q.
+
