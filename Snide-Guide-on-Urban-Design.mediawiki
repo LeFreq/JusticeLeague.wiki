@@ -7,13 +7,10 @@ There are two enemies for city design:
 
 ==Allies==
 
-Architecture:  large buildings vs. interconnected smaller structures
-Human similarities: 
-Human differences:  diversity vs. 
-Peoples willingness to work for your city
-Natural Resources:
-Terrain
-Interconnectedness to other cities
+*Architecture:  large buildings vs. interconnected smaller structures
+*Human similarities: Human differences:  diversity vs. Peoples willingness to work for your city
+*Natural Resources: Terrain
+*Interconnectedness to other cities
 
 ==Building your vision ==
 
