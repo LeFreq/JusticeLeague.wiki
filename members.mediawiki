@@ -1,12 +1,13 @@
-Members are known within the org as a color.  Different colors, of course, mean different things.
+Members are known within the org as a color.  Different colors, of course, mean different things.  Shirts, arm or head bands.
 
-* Black:  chaotic side of man needing the most freedom of expression
+* White:  management
 * Red:  the strength side, protecting the organization
-* Orange:  intelligence, staying on the right side of the law, etc. 
+* Orange:  intelligence, staying on the right side of the law, building stuff etc. 
 * Yellow:  healing, logos, paraphenalia
 * Green:  scouting out new recruits
 * Blue:  self-sufficiency methods, research
 * Purple:  methods/engineerings
+* Black:  chaotic side of man needing the most freedom of expression
 
 Members will be referred to by their color name, plus the number of their membership.  Like green24:  the 24th member of FC and sorted into the group to find new members.
 ----
