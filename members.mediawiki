@@ -1,4 +1,4 @@
-Members are known within the org as a color.  Different colors, of course, mean different things.  Shirts, arm or head bands.
+Members are known within the org as a color, like the sorting hat at Hogwarts.  Different colors, of course, mean different things.  Shirts, arm or head bands.  The white band assigns you one.
 
 * White:  management
 * Red:  the strength side, protecting the organization
