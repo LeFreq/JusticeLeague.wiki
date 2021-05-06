@@ -11,8 +11,6 @@ The Jedi training is not a set of courses that one gives the apprentice.  It is 
 Of course, that's the "soft" approach.  The hard approach is to throw them into the fire until they have to re-organize their being in relation to the Universe.  This trains them faster but has risks if done improperly.  Such Jedi are called Sith (or, singular: a Sith'ari) and creates markings on their skin (tattoos of sorts).  The Sith'ari reveal less compassion or mercy than regular Jedi, but this doesn't make them cruel.  See the [[Jedi:principles|Snide Guide]] version.
 
 In either case, this is hence a Jedi generally has few apprentices.
-
---Annikin
 ----
 
 A master may find a worthy apprentice and fight them, engaging them masterfully, until they see they are defeated.  Such an operation requires a lot of coversion and cover so as not to reveal that one is a master.
@@ -21,9 +19,11 @@ The master knows the ancient properties of the eyes, motion, and ears and can us
 ----
 The Jedi master watches for events that show movements in the Force (say tanks going through a city), and moves with equal intensity to counter-balance things or to protect their higher interests at stake. 
 ----
+It is always a sign of the soul, every expression of Man.  Every sign can be read, if you care enough.
+----
 "He who controls others may be powerful,
 but he who has mastered himself is mightier still." --Zen
 ----
-TODO:  There should be a hand sign for Jedi so that they can communicate without words to confer a "blessing" to others and wish them well on their way.  Something akin to "may the Force be with you" 
+TODO:  There should be a hand sign for Jedi so that they can communicate without words to confer a "blessing" to others and wish them well on their way.  Something akin to "may the Force be with you".  
 ----
 See also [[Jedi:Initiation]].
