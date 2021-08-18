@@ -7,8 +7,9 @@
 * Any design that requires lubrication is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Most such designs can be replaced by employing mecheng maxim option #1: different material
 * Design inefficiencies are heralded by one of 4 measurable factors:
 *# noise (squeaks, clatter/knocks, pings)
-*# vibration (out-of-balance by weight, out-of-balance by composition of material, 
+*# vibration 
 *# heat
 *# waste products (pollution, unburned hydrocarbons)
+* Most every mechanical contraption can be diagnosed and queried with stethoscope.  A machinist should always have one available.
 
 
