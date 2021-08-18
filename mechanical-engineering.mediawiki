@@ -1,9 +1,9 @@
 * One can always get arbitrarily close to 100% efficient.  All the time.  But no one knows how long or how much money it will take to get there...
-* Any engineering challenge can be met with one of four solution-paths:
-*# Different ''material''
-*# A layer of ''indirection''
-*# Greater ''precision''
-*# Changing power source or quantity.
+* Any engineering challenge can be met with one of four solution-paths (macro/micro):
+*# Different ''material'': purity of materials
+*# A layer of ''indirection'':  design geometry
+*# Greater ''precision'': QCD interactions
+*# Changing power quantity or source.
 * Any design that requires lubrication is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Most such designs can be replaced by employing mecheng maxim option #1: different material
 * Design inefficiencies are heralded by one of 4 measurable factors:
 *# noise (squeaks, clatter/knocks, pings)
