@@ -1,0 +1,9 @@
+* One can always improve
+* One can always solve a software engineering problem with one of four techniques:
+*# layer of indirection (pointers, etc.)
+*# greater processing power/more memory
+
+* time vs space
+
+
+* 
