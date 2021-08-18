@@ -10,6 +10,6 @@
 *# vibration 
 *# heat
 *# waste products (pollution, unburned hydrocarbons)
-* Most every mechanical contraption can be diagnosed and queried with stethoscope.  A machinist should always have one available.
+* Most every mechanical contraption can be diagnosed (what is going wrong) and queried (what is it's design?) with stethoscope.  A machinist should always have one available.
 
 
