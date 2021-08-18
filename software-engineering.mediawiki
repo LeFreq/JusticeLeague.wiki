@@ -5,7 +5,7 @@
 
 * time vs space
 ----
-Adapt this:
+Adapt this and move to singularity project (see [[Spirit]] page):
 * One can always get arbitrarily close to 100% efficient.  All the time.  But no one knows how long or how much money it will take to get there...
 * Any engineering challenge can be met with one of four solution-paths (macro/micro):
 *# Different ''material'': purity of materials
