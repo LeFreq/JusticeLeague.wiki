@@ -5,5 +5,10 @@
 *# Greater ''precision''
 *# Changing power source or quantity.
 * All designs that require lubrication are generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Most such designs can be replaced by employing mecheng maxim option #1: different material
+* Design inefficiencies are heralded by one of 4 measurable factors:
+*# noise
+*# vibration
+*# heat
+*# waste products (pollution)
 
 
