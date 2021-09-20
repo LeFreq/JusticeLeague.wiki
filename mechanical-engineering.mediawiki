@@ -11,6 +11,6 @@
 *# heat
 *# waste products (pollution, unburned hydrocarbons)
 * Most every mechanical contraption can be diagnosed (what is going wrong) and queried (what is it's design?) with stethoscope.  A machinist should always have one available.
-* Stay pure.  The test of your skillz is how little you depend on other systems to do your bidding:  electric, chemical, muclear?  or other assistance to buffer your lack of mechanical engineering.
-
+* Already have an engineered solution but it's not working? Refactor mercilessly -- change your design.
+* Stay pure.  The test of your skillz is how little you depend on other systems to do your bidding:  electric, chemical, nuclear?  or other assistance to buffer your lack of mechanical engineering.
 
