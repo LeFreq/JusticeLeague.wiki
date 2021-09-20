@@ -3,7 +3,7 @@
 *# Different ''material'': purity of materials that better match your problem
 *# A layer of ''indirection'':  adding another dimension to the design
 *# Greater ''precision'': QCD interactions
-*# Changing power quantity or source.
+*# Changing source of power.
 *# None of these working?  Refactor your design.
 * Any design that requires lubrication (beyond ~2psi?) is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Most such designs can be replaced by employing mecheng maxim option #1: different material
 * Design inefficiencies are heralded by one of 4 measurable factors:
