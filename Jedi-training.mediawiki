@@ -26,4 +26,6 @@ but he who has mastered himself is mightier still." --Zen
 ----
 TODO:  There should be a hand sign for Jedi so that they can communicate without words to confer a "blessing" to others and wish them well on their way.  Something akin to "may the Force be with you".  
 ----
+The Jedi knows that all magic needs only 2 techniques:  distraction and/or preparation.  These two are divided further into distraction of the mind (akin to stage magic) vs. distraction of the body (akin to mesmerization) and preparation through separation of items (redundancy) and preparation through connection (something visible connected to something hidden).  
+----
 See also [[Jedi:Initiation]].
