@@ -1,10 +1,10 @@
-INTERNAL USE ONLY (voice comp)
+INTERNAL USE ONLY
 
 Not really a battery, as there's only 10 questions, but..
 
 # (INT philosophy test) What is the purpose of life?
 # (CON motivation) Why are you here?
-# (PTY ) What are you experiences with GOD, the Force, or the transcendental?
+# (PTY ) What are you experiences with GOD, the Force, or the [[Spirit|transcendental]]?
 # (STR attitude) Why do you want to be a Jedi/interested in Jedi?
 # (WIS moral response) You're outside and see a turtle on its back, legs wrestling in the air unable to right itself.  What is your response?
 # (ASM+DEX kinesthetic test) Hold out your hands, look down, look right (do they follow your or theirs), look up
