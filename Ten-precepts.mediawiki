@@ -20,7 +20,7 @@ Value is represented by money (when it's working correctly and not printed mindl
 
 Money leaves via investment.
 Experience creates more value.
-Money -> Investment -> Experience -> Growth -> money
+Money -> Investment -> Experience -> Growth -> money.  This is the "kreb's cycle" of the economic system.
 
 ----
 See also:
