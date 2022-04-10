@@ -4,13 +4,14 @@
 *# A layer of ''indirection'':  adding another dimension to the design
 *# Greater ''precision'': QCD interactions
 *# Changing source of power.
-*# None of these working?  Refactor your design.
+*# None of these working?  Refactor your design or question the specification.
 * Any design that requires lubrication (beyond ~2psi?) is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Most such designs can be replaced by employing mecheng maxim option #1: different material
 * Design inefficiencies are heralded by one of 4 measurable factors:
 *# visual or audible noise (ugly, squeaks, clatter/knocks, pings)
 *# vibration (out-of-balance)
 *# heat
-*# waste products (pollution, unburned hydrocarbons)
+*# odors, waste products (pollution, unburned hydrocarbons)
 * Most every mechanical contraption can be diagnosed (what is going wrong) and queried (what is it's design?) with stethoscope.  A machinist should always have one available.
-* Stay pure.  The test of your skillz is how little you depend on other systems to do your bidding:  electric, chemical, nuclear?  or other assistance to buffer your lack of mechanical engineering.
+* You can always trade a motion problem with a structual or vica versa.  Each of these should be equall.  Consider a helicopter`s rolling problem with forward motion, a shroud during forward motion or counter-rotating blade can solve the same problem equally.  You just have to figure out how to make it equal.
+* Stay pure.  The test of your skillz is how little you depend on other systems to do your bidding:  electric or other assistance to buffer your lack of mechanical engineering.
 
