@@ -16,6 +16,6 @@
 * Stay pure.  The test of your skillz is how little you depend on other systems to do your bidding:  electric, or other assistance to buffer your lack of mechanical engineering.
 ----
 Mechanical Science, like computer science, a vast field of study.
-* ''''Engineering''':  This can be divided into two camps:  ''statics'' (like a bridge) vs. ''motion'' (like a flywheel).  All solutions ultimately use a combination of these, but there are always '''two''' (and only two) elegant solutions that focus on either of these options (except in the boundary case of energy-delivery).  An engineer or architect must seek them.
+* '''Engineering''':  This can be divided into two camps:  ''statics'' (like a bridge) vs. ''motion'' (like a flywheel).  All solutions ultimately use a combination of these, but there are always '''two''' (and only two) elegant solutions that focus on either of these options (except in the boundary case of energy-delivery).  An engineer or architect must seek them.
 *'''Architecture''': Interfacing with humans (''ergonomics'') and ''modularization''.  The latter deals with how best to design materials/components so that they can be re-used for many applications.  A motor module that can be used in a VCR can be re-used in a washing machine.  Once a customer knows ''exactly'' what they want (generally never), they can customize these modular designs into the perfect, application-specific design, usually saving a little (or a lot) on energy and space, at the trade-off ''cost''.
 
