@@ -12,7 +12,7 @@
 *# heat
 *# odors, waste products (pollution, unburned hydrocarbons)
 * Most every mechanical contraption can be diagnosed (what is going wrong) and queried (what is it's design?) with stethoscope.  A machinist should always have one available.
-* You can always trade a motion problem with a structural or vica versa.  Each of these should be equal.  Consider a helicopter`s rolling problem with forward motion, a shroud during forward motion or counter-rotating blade can solve the same problem equally.  Maybe a sail-car or large ramp instead of an engine to get from here to there.  You just have to figure out how to make it equal.
+* You can always trade a motion problem with a structural one and ''vice versa''.  Each of these should be equal.  Consider a helicopter`s rolling problem with forward motion, a shroud during forward motion or counter-rotating blade can solve the same problem equally.  Maybe a sail-car or large ramp instead of an engine to get from here to there.  You just have to figure out how to make it equal.
 * Stay pure.  The test of your skillz is how little you depend on other systems to do your bidding:  electric, or other assistance to buffer your lack of mechanical engineering.
 ----
 Mechanical Science, like computer science, is a vast field of study.  The primary division is between two independent, yet complementary fields:
