@@ -29,3 +29,4 @@ Basic machines from which one builds all ''compound'' machines:
 * tension and solidity: rope, hose, steel plate (adds order through QM)
 *
 
+REgarding ergonomics:  one should be able to accomplish any kind of work with no more than 4 knobs or levers.
