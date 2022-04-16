@@ -21,9 +21,11 @@ Mechanical Science, like computer science, is a vast field of study.  The primar
 
 Around these are services that provide modification of the standard parts (drilling holes in a metal frame), repair folks that can fix the standard parts where modularization doesn't go(?).
 ----
+A machine is solidity + force resulting in some controlled (new) effect.
+
 Basic machines from which one builds all ''compound'' machines:
 * inclined plane (trades speed for less force)/(or just counters gravity)
-* tooth and mesh (counters conductance, adds friction)
+* tooth and mesh:  joinery, gear surfaces (counters conductance, adds friction)
 * tension and solidity: rope, hose, steel plate (adds order through QM)
 *
 
