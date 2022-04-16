@@ -1,9 +1,8 @@
-* One can always get arbitrarily close to 100% efficient.  All the time.  But no one knows how long or how much money it will take to get there...
 * Any engineering challenge can be met with one of four solution-paths (macro/micro):
 *# Different ''material'': purity of materials that better match your problem
 *# A layer of ''indirection'':  adding another dimension to the design
 *# Greater ''precision'': QCD interactions
-*# Changing source of power.
+*# Changing source of power.?
 *# None of these working?  Refactor your design or question the specification.
 * Any design that requires lubrication (beyond ~2psi?) is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Most such designs can be replaced by employing mecheng maxim option #2: a layer of indirection
 * Design deficiencies are heralded by one of 4 measurable factors:
@@ -12,6 +11,7 @@
 *# heat
 *# odors, waste products (pollution, unburned hydrocarbons)
 * Most every mechanical contraption can be diagnosed (what is going wrong) and queried (what is it's design?) with stethoscope.  A machinist should always have one available.
+* One can always get arbitrarily close to 100% efficient.  All the time.  But no one knows how long or how much money it will take to get there...
 * You can always trade a motion problem with a structural one and ''vice versa''.  Each of these should be equal.  Consider a helicopter`s rolling problem with forward motion, a shroud during forward motion or counter-rotating blade can solve the same problem equally.  Maybe a sail-car or large ramp instead of an engine to get from here to there.  You just have to figure out how to make it equal.
 * Stay pure.  The test of your skillz is how little you depend on other systems to do your bidding:  electric, or other assistance to buffer your lack of mechanical engineering.
 ----
@@ -20,3 +20,10 @@ Mechanical Science, like computer science, is a vast field of study.  The primar
 *'''Architecture''': Interfacing with humans (''ergonomics'') and ''modularization''.  The latter deals with how best to design materials/components so that they can be re-used for many applications.  A motor module that can be used in a VCR can be re-used in a washing machine.  Once a customer knows ''exactly'' what they want (generally never), they can customize these modular designs into the perfect, application-specific design, usually saving a little (or a lot) on energy and space, at the trade-off ''cost''.
 
 Around these are services that provide modification of the standard parts (drilling holes in a metal frame), repair folks that can fix the standard parts where modularization doesn't go(?).
+----
+Basic machines from which one builds all ''compound'' machines:
+* inclined plane (trades speed for less force)/(or just counters gravity)
+* tooth and mesh (counters conductance, adds friction)
+* tension and solidity: rope, hose, steel plate (adds order through QM)
+*
+
