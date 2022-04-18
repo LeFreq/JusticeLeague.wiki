@@ -31,4 +31,6 @@ Basic machines from which one builds all ''compound'' machines:
 
 A universal ID, 4-4 alphanumeric digits, plus 4 more at the end to specify variants of the same.  A marker of some kind for meta products that support the modular system, and a checkbox that should be checked whenever a modification is made to the unit (does not include repairs with identical parts).
 
+Enclosures need not be part of the inventory or modular, but help provide distinction at local economics and craftslan.
+
 REgarding ergonomics:  one should be able to accomplish any kind of work with no more than 4 knobs or levers.
