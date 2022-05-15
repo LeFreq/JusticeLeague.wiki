@@ -10,4 +10,4 @@ It is said that Luke Skywalker tried to train Jedi, but it went horribly wrong a
 ----
 Transactions.  The Jedi stay anonymous to the system-at-large, at least until there is a leader in which they trust and/or believe.  They should not give personal information to anyone before then.  Such information endangers the independence of the Jedi and could tie them down into the political battles of which they are commissioned to stay independent.
 
-If a Jedi is asked how they do things that are concealed by the Order (How did you do that?), the Master simply can simply remind them that it is sometimes best ''not'' to reveal things for the protection of the whole.
+If a Jedi is asked how they do things that are concealed by the Order (How did you do that?), the Master simply can simply remind them that they are Jedi, and that it is sometimes best ''not'' to reveal things for the protection of the whole.
