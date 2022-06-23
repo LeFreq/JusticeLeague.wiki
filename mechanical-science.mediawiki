@@ -3,7 +3,7 @@
 *# Different ''material'': purity of materials that better match your problem
 *# Greater ''precision'': QCD interactions
 *# Adding more power or structure, but see #1.
-* Any design that requires lubrication (beyond ~2psi?) is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Most such designs can be replaced by employing mecheng maxim option #2: a layer of indirection
+* Any design that requires lubrication (beyond ~2psi?) is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Most such designs can be replaced by employing mecheng maxim option #1: a layer of indirection
 * Design deficiencies are heralded by one of 4 measurable factors:
 *# visual or audible noise (ugly, squeaks, clatter/knocks, pings, loud jet exhaust)
 *# vibration (out-of-balance)
