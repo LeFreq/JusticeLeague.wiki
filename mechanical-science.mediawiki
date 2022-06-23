@@ -1,9 +1,8 @@
-* Any engineering challenge can be met with one of four solution-paths (macro/micro):
+* Any mechanical science challenge can be met with one of four solution-paths (macro/micro):
+*# A layer of ''indirection'' or ''encapsulation'' of functions:  adding another dimension or reducing the dimensionality of the design
 *# Different ''material'': purity of materials that better match your problem
-*# A layer of ''indirection'':  adding another dimension to the design
 *# Greater ''precision'': QCD interactions
-*# Changing source of power.?
-*# None of these working?  Refactor your design or question the specification.
+*# Adding more power or structure, but see #1.
 * Any design that requires lubrication (beyond ~2psi?) is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Most such designs can be replaced by employing mecheng maxim option #2: a layer of indirection
 * Design deficiencies are heralded by one of 4 measurable factors:
 *# visual or audible noise (ugly, squeaks, clatter/knocks, pings, loud jet exhaust)
