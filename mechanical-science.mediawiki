@@ -1,5 +1,5 @@
 * Any mechanical science challenge can be met with one of four solution-paths (macro/micro):
-*# A layer of ''indirection'' or ''encapsulation'' of functions:  adding another dimension or reducing the dimensionality of the design
+*# A layer of ''indirection'' or ''encapsulation'' of functions:  adding another dimension or reducing the redundancy of the design
 *# Different ''material'': purity of materials that better match your problem
 *# Greater ''precision'': QCD interactions
 *# Adding more power or structure, but see #1.
