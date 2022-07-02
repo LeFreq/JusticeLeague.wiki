@@ -12,7 +12,7 @@ Since most every ''good'' design in mechanical engineering requires a bit of arc
 *# vibration (out-of-balance)
 *# heat
 *# odors, waste products (pollution, unburned hydrocarbons)
-* Most every mechanical contraption can be diagnosed (what is going wrong) and queried (what is it's design?) with stethoscope.  A machinist should always have one available.
+* Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope.  A machinist should always have one available.
 * One can always get arbitrarily close to 100% efficient.  All the time.  But no one knows how long or how much money it will take to get there...
 * You can always trade a energy-consumoption problem with a structural-static one and ''vice versa''.  Each of these should be equal.  Consider a helicopter`s rolling problem with forward motion, a shroud during forward motion or counter-rotating blade can solve the same problem equally.  Maybe a sail-car or large ramp instead of an engine to get from here to there.  You just have to figure out how to make it equal.
 * Stay pure.  The test of your skillz is how little you depend on other systems to do your bidding:  electric, or other assistance to buffer your lack of mechanical engineering.
