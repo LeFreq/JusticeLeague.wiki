@@ -1,20 +1,21 @@
-Since most every ''good'' design in mechanical engineering requires a bit of architectural or design ''finesse'', I'm calling the field '''mechanical science''', just like computer science, because there is a lot more to good design than engineering constraints alone.  Automotive architecture vs. automotive engineering is one example.
+Since most every ''good'' design in mechanical engineering requires a bit of architectural or design ''finesse'', I'm calling the field '''mechanical science''', just like computer science, because there is a lot more to good design than engineering constraints alone.  Automotive architecture vs. automotive engineering is one example.  Mechanical science is a combination of mastering '''force''' with '''statics'''.  Mechanical science is the ability, using only simple materials and forces, to solve arbitrarily-complex problems.
 
-* Any mechanical science challenge can be met with one of four solution-paths (macro/micro):
-*# A layer of ''indirection'' or ''encapsulation'' of functions:  adding another dimension or reducing the redundancy of the design
-*# more user control
+* Rule #1:  One can always trade a energy-consumption problem with a structural-static problem or ''vice versa''.  Each of these should be considered equal constraints/opportunities.  Further, one can lower the usage of one arbitrarily low (but not 0) by increasing the other.  Consider a helicopter`s rolling problem with forward motion, a shroud during forward motion or counter-rotating blade can solve the same problem equally.  Maybe a sail-car or large ramp instead of an engine to get from here to there.  You just have to figure out how to make it equal.
+* Rule #2:  Any mechanical science challenge can be met with one of four solution-paths (macro/micro):
+*# More use of user control and/or intelligence, but see the following...
+*# A layer of ''indirection'' or ''encapsulation'' of function:  adding another dimension or reducing the redundancy of the design
 *# Different or purer ''material''
 *# Greater ''precision'''
 *# Adding more power or structure, but see #1.
-* Any design that requires lubrication (beyond ~2psi?) is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Most such designs can be replaced by employing mecheng maxim option #1: a layer of indirection or encapsulation.
-* Design deficiencies are heralded by one of 4 measurable factors:
-*# visual or audible noise (ugly, squeaks, clatter/knocks, pings, loud jet exhaust)
+* Rule #3:  One can always get arbitrarily close to 100% efficient. All the time. But no one knows how long or how much money it will take to get there...
+* Rule #4:  Any design that requires lubrication (beyond ~2psi?) is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Rule #2.
+* Rule #5:  Design deficiencies are heralded by one of 4 measurable factors:
+*# visual or audible noise (ugly, squeaks, clatter/knocks, pings, loud exhaust)
 *# vibration (out-of-balance)
 *# heat
 *# odors, waste products (pollution, unburned hydrocarbons)
 * Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope.  A machinist should always have one available.
-* One can always get arbitrarily close to 100% efficient.  All the time.  But no one knows how long or how much money it will take to get there...
-* You can always trade a energy-consumoption problem with a structural-static one and ''vice versa''.  Each of these should be equal.  Consider a helicopter`s rolling problem with forward motion, a shroud during forward motion or counter-rotating blade can solve the same problem equally.  Maybe a sail-car or large ramp instead of an engine to get from here to there.  You just have to figure out how to make it equal.
+
 * Stay pure.  The test of your skillz is how little you depend on other systems to do your bidding:  electric, or other assistance to buffer your lack of mechanical engineering.
 ----
 Mechanical Science, like computer science, is a vast field of study.  The primary division is between two independent, yet complementary fields:
