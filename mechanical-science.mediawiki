@@ -15,8 +15,8 @@ Since most every ''good'' design in mechanical engineering requires a bit of arc
 *# heat
 *# odors, waste products (pollution, unburned hydrocarbons)
 * Maxim #6:  There is always a ''perfect'' solution to any mechanical science problem.  You just have to look for it.  The perfect solution is all of the following: '''efficient''', high '''precision''' (goes right to the core of energy vs statics), '''minimal''' material use, and gets the job done '''correctly'''.
-* Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope.  A machinist should always have one available.
 
+* Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope.  A machinist should always have one available.
 * Stay pure.  The test of your skillz is how little you depend on other systems to do your bidding:  electric, or other assistance to buffer your lack of mechanical engineering.
 ----
 Mechanical Science, like computer science, is a vast field of study.  The primary division is between two independent, yet complementary fields:
