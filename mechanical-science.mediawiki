@@ -17,7 +17,7 @@ Since most every ''good'' design in mechanical engineering requires a bit of arc
 * Maxim #6:  There is always a ''perfect'' solution to any mechanical science problem.  You just have to look for it.  The perfect solution is all of the following: '''efficient''', '''precise''' (getting to the core of the exchange between motion vs. statics), '''minimal''' (low material use), and '''correct''' (does the specified job).
 
 * Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope.  A machinist should always have one available.
-* Stay pure.  The test of your skillz is how little you depend on other systems to do your bidding:  electric, or other assistance to buffer your lack of mechanical engineering.
+* Stay pure.  The test of your skillz is how little you depend on other disciplines to do your bidding:  electrical, chemical or otherwise to buffer your lack of mechanical engineering.
 ----
 Mechanical Science, like computer science, is a vast field of study.  The primary division is between two independent, yet complementary fields:
 * '''Engineering''':  This can be divided into two camps:  ''statics'' (like a bridge) vs. ''motion'' (like a flywheel).  All solutions ultimately use a combination of these, but there are always '''two''' (and only two) elegant solutions that focus on either of these options (except in the boundary case of energy-delivery).  An engineer or architect must seek them.
