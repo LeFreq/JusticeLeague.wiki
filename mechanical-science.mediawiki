@@ -1,7 +1,7 @@
 Since most every ''good'' design in mechanical engineering requires a bit of architectural or design ''finesse'', I'm calling the field '''mechanical science''', just like computer science, because there is a lot more to good design than engineering constraints alone.  Automotive architecture vs. automotive engineering is one example.  Mechanical science is a combination of mastering '''force''' with '''statics'''.  Mechanical science is the ability, using only simple materials and forces, to solve arbitrarily-complex problems.
 
 * Maxim #1:  One can always trade a energy-consumption problem with a structural-static problem or ''vice versa''.  Each of these should be considered equal constraints/opportunities.  Further, one can lower the usage of one arbitrarily low (but not 0) by increasing the other.  Examples:  Consider a helicopter`s rolling problem with forward motion, a shroud during forward motion or counter-rotating blade can solve the same problem equally.  Maybe a sail-car or large ramp instead of an engine to get from here to there.  You just have to figure out how to make it equal.
-* Maxim #2:  Any mechanical science challenge can be met with one of four solution-paths (macro/micro):
+* Maxim #2:  Any mechanical science challenge can be met with one of five solution-paths (macro/micro):
 *# More use of user control and/or intelligence, but see the following...
 *# A layer of ''indirection'' or ''encapsulation'' of function:  adding another dimension or reducing the redundancy of the design
 *# Different or purer ''material''
