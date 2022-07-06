@@ -8,7 +8,7 @@ Since most every ''good'' design in mechanical engineering requires a bit of arc
 *# Greater ''precision'''
 *# Adding more power or structure, but see #1.
 * Maxim #3:  One can always get arbitrarily close to 100% efficient. All the time. But no one knows how long or how much money it will take to get there...
-* Maxim #4:  Any design that requires lubrication (beyond ~2psi?) is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Rule #2.
+* Maxim #4:  Any design that requires lubrication (beyond ~2psi and less than 108<sup>o</sup>F) is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Rule #2.
 * Maxim #5:  Design deficiencies are heralded by one of 4 measurable factors:
 *# visual or audible noise (Examples: ugly, squeaks, clatter/knocks, pings, loud exhaust)
 *# vibration (out-of-balance)
