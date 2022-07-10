@@ -1,21 +1,21 @@
 Since most every ''good'' design in mechanical engineering requires a bit of architectural or design ''finesse'', I'm calling the field '''mechanical science''', just like computer science, because there is a lot more to good design than engineering constraints alone.  Automotive architecture vs. automotive engineering is one example.  Mechanical science is a combination of mastering '''force''' with '''statics'''.  Mechanical science is the ability, using only simple materials and forces, to solve arbitrarily-complex problems.
 
-* Maxim #1: No matter what the problem or challenge, there is ''always'' a mechanical solution to it.  Perhaps you won't have the technology for it, but there's a solution to that also.
-* Maxim #1:  One can always trade a energy-consumption problem with a structural-static problem or ''vice versa''.  Each of these should be considered equal constraints/opportunities.  Further, one can lower the usage of one arbitrarily low (but not 0) by increasing the other.  Examples:  Consider a helicopter`s rolling problem with forward motion, a shroud during forward motion or counter-rotating blade can solve the same problem equally.  Maybe a sail-car or large ramp instead of an engine to get from here to there.  You just have to figure out how to make it equal.
-* Maxim #2:  Any mechanical science challenge can be met with one of five solution-paths (macro/micro):
-*# More use of user control and/or intelligence, but see the following...
-*# A layer of ''indirection'' or ''encapsulation'' of function:  adding another dimension or reducing the redundancy of the design
+* Maxim #1: No matter what the problem or challenge -- unless it involves generating light -- there is ''always'' a mechanical solution to it.  Perhaps you won't have the technology for it, but there's a solution to that also within these maxims.
+* Maxim #2:  One can always trade a energy-consumption problem with a structural-static problem or ''vice versa''.  Each of these should be considered equal constraints/opportunities.  Further, one can lower the usage of one arbitrarily low (but not 0) by increasing the other.  ExamplesXXX:  Consider a helicopter`s rolling problem with forward motion, a shroud during forward motion or counter-rotating blade can solve the same problem equally.  Maybe a sail-car or large ramp instead of an engine to get from here to there.  You just have to figure out how to make it equal.
+* Maxim #3:  Any mechanical science challenge can be met with one of four solution-paths (macro/micro):
+*# A layer of ''indirection'' or ''encapsulation'' of function:  adding another dimension or ''reducing'' the redundancy of the design
 *# Different or purer ''material''
 *# Greater ''precision'''
 *# Adding more power or structure, but see #1.
-* Maxim #3:  One can always get arbitrarily close to 100% efficient. All the time. But no one knows how long or how much money it will take to get there...
-* Maxim #4:  Any design that requires lubrication (beyond ~2psi and less than 108<sup>o</sup>F) is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Rule #2.
-* Maxim #5:  Design deficiencies are heralded by one of 4 measurable factors:
+* Maxim #4 If you've ran out of time or budget (or interest), there's always the hidden fifth option:  shift control to the user.
+* Maxim #5:  One can always get arbitrarily close to 100% efficient. All the time. But no one knows how long or how much money it will take to get there...
+* Maxim #6:  Any design that requires lubrication (beyond ~2psi and less than 108<sup>o</sup>F) is generally '''bad''' engineering, making cheap choices that will effect the whole life-cycle of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Rule #2.
+* Maxim #7:  Design deficiencies are heralded by one of 4 measurable factors:
 *# visual or audible noise (Examples: ugly, squeaks, clatter/knocks, pings, loud exhaust)
 *# vibration (out-of-balance)
 *# heat
 *# odors, waste products (pollution, unburned hydrocarbons)
-* Maxim #6:  There is always a ''elegant'' solution to any mechanical science problem.  You just have to look for it.  The elegant solution is all of the following: '''efficient''', '''precise''' (getting to the core of the exchange between motion vs. statics), '''minimal''' (simple, low material use), and '''correct''' (does the specified job).  
+* Maxim #8:  There is always a ''elegant'' solution to any mechanical science problem.  You just have to look for it.  The elegant solution is all of the following: '''efficient''', '''precise''' (getting to the core of the exchange between motion vs. statics), '''minimal''' (simple, low material use), and '''correct''' (does the specified job).  
 
 * Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope.  A machinist should always have one available.
 * Stay pure.  The test of your skillz is how little you depend on other disciplines to do your bidding:  electrical, chemical or otherwise to buffer your lack of mechanical engineering.
