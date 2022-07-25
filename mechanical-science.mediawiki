@@ -7,7 +7,7 @@ Since most every ''good'' design in mechanical engineering requires a bit of arc
 *# Adding ''encapsulation'' of function:  ''reducing'' the redundancy of the design or turning a linear problem into a rotational one.
 *# Different or purer ''material''
 *# Greater ''precision'''
-*# Adding more power or more structure, but see Maxim #3.
+*# As a last resort, using more power or more structure, but see Maxim #3.
 * Maxim #4 If you've ran out of time or budget (or interest), there's always the hidden fifth option:  shift control to the user.
 * Maxim #5:  One can always get arbitrarily close to 100% efficient. All the time. But no one knows how long or how much money it will take to get there...  An engineer should aim for at least one 9 (90% or better), otherwise they're just enthusiasts of the art.
 * Maxim #6:  Any design that requires lubrication (excess means beyond ~2psi or more than 108<sup>o</sup>F) is generally '''bad''' engineering, making cheap choices that will effect the whole life of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Rule #2.
