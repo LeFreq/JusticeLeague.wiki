@@ -11,7 +11,7 @@
 * Maxim #6:  One can always get arbitrarily close to 100% efficient. All the time. But no one knows how long or how much money it will take to get there...  An engineer should aim for at least one 9 (90% or better), otherwise they're just enthusiasts of the art.
 * Maxim #7:  Any design that requires lubrication (excess means beyond ~2psi or more than 108<sup>o</sup>F) is generally '''bad''' engineering, making cheap choices that will effect the whole life of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Maxim #4.
 * Maxim #8:  Design deficiencies are heralded by one of 4 measurable factors:
-*# visual or audible noise (Examples: excess movements, squeaks, clatter/knocks, pings, loud exhaust)
+*# noise (Examples: squeaks, clatter/knocks, pings, loud exhaust)
 *# vibrations or turbulence 
 *# heat or light
 *# odors, waste products (smoke, unburned hydrocarbons)
