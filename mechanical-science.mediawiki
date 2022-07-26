@@ -17,6 +17,6 @@
 *# odors, waste products (smoke, unburned hydrocarbons)
 
 * Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope.  A machinist should always have one available.
-* Stay pure.  The test of your skillz is how little you depend on other disciplines to do your bidding:  electrical, chemical or otherwise to buffer your lack of mechanical engineering.
+* Stay pure.  The test of your skills is how little you depend on other disciplines to do your bidding:  electrical, chemical or otherwise to buffer your lack of mechanical engineering.
 ----
 See also:  [[mechanical science 2]].
