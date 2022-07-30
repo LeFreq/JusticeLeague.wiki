@@ -12,7 +12,7 @@
 * Maxim #7:  Any design that requires lubrication (excess means beyond ~2psi or more than 108<sup>o</sup>F) is generally '''bad''' engineering, making cheap choices that will effect the whole life of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Maxim #4.
 * Maxim #8:  Design deficiencies are heralded by one of 4 measurable factors:
 *# noise (squeaks, clatter/knocks, pings, loud exhaust)
-*# vibrations or turbulence 
+*# excess motion (vibrations, turbulence, uncaptured movement)
 *# heat or light
 *# odors, waste products (smoke, unburned hydrocarbons)
 
