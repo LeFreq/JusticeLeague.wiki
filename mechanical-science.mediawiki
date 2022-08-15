@@ -9,14 +9,14 @@
 *# As a last resort, using more power or adding more structure, but see Maxim #4.
 * Maxim #5: If you've ran out of time or budget (or interest), there's always the hidden sixth option:  shift control to the user.
 * Maxim #6:  One can always get arbitrarily close to 100% efficient.  Always.  But no one knows how long or how much money it will take to get there...  An engineer should aim for at least one 9 (90% or better), otherwise they're just enthusiasts of the art.
-* Maxim #7:  Any design that requires lubrication (excess means beyond ~2psi or more than 108<sup>o</sup>F) is generally '''bad''' engineering, making cheap choices that will effect the whole life of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Maxim #4.
-* Maxim #8:  Design deficiencies are heralded by one of 4 measurable factors:
+* Maxim #7:  Any design that requires lubrication (beyond ~2psi or more than 108<sup>o</sup>F) is generally '''bad''' engineering, making easy choices that will betray the life of the machine.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Maxim #4.
+* Maxim #8:  Design deficiencies are heralded by 1 of 4 measurable factors:
 *# noise (squeaks, clatter/knocks, pings, loud exhaust)
 *# excess motion (vibrations, turbulence, uncaptured movement)
 *# heat or light
 *# odors, waste products (smoke, unburned hydrocarbons)
 
-* Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope.  A machinist should always have one available.
-* Stay pure.  The test of your skills is how little you depend on other disciplines to do your bidding:  electrical, chemical or otherwise to buffer your lack of mechanical engineering.
+* Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope and a light hammer.  A machinist should always have one available.
+* Stay pure.  The test of your skills is how little you depend on other disciplines to do your bidding:  electrical, chemical, or otherwise to buffer your lack of mechanical engineering.
 ----
 See also:  [[mechanical science 2]].
