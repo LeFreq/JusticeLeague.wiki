@@ -19,6 +19,7 @@ Since most every ''good'' design in mechanical engineering requires a bit of arc
 *# vibrations or turbulence 
 *# heat or light
 *# odors, waste products (smoke, unburned hydrocarbons)
+* Maxim #9:  Finally, master your tools or they will master you.  People get hurt by machines when they don't understand them well.  An engineer should try to understand everything they use and continually stay on top of their field.
 
 * Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope.  A machinist should always have one available.
 * Stay pure.  The test of your skillz is how little you depend on other disciplines to do your bidding:  electrical, chemical or otherwise to buffer your lack of mechanical engineering.
