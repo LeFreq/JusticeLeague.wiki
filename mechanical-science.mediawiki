@@ -15,8 +15,9 @@
 *# excess motion (vibrations, turbulence, uncaptured movement)
 *# heat or light
 *# odors, waste products (smoke, unburned hydrocarbons)
+* Maxim #9:  Master your tools, or they will master you.
 
-* Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope and a light hammer.  A machinist should always have one available.
+* Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope and a light hammer.  A machinist should always have these available.
 * Stay pure.  The test of your skills is how little you depend on other disciplines to do your bidding:  electrical, chemical, or otherwise to buffer your lack of mechanical engineering.
 ----
 See also:  [[mechanical science 2]].
