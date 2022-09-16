@@ -3,10 +3,10 @@
 * Maxim #3:  One can trade any energy-consumption problem into a structural-static problem or ''vice versa''.  Each of these should be considered equal constraints/solutions.  Further, one can lower the usage of one (but not to 0) by increasing the other.  If you have no limit on time, you can often get nature to do the work with 0 energy consumed.
 * Maxim #4:  Any mechanical science challenge can be met with one of five solution-paths:
 *# A layer of ''indirection'' or ''dissolution'':  breaking down something into smaller pieces that connect to one another. (XX? a nail into a screw?) (XXExample:  you want to keep the strength of steel but you want the flexibility of leather:  ring mail).
-*# Adding ''encapsulation'' of function:  ''reducing'' the redundancy of the design or turning a linear problem into a rotational one.
+*# Adding ''encapsulation'' of function:  ''reducing'' the redundancy of the design or turning a linear problem into a rotational one, for example.
 *# Different or purer ''material''
 *# Greater ''precision'''
-*# As a last resort, using more power or adding more structure, but see Maxim #4.
+*# As a last resort, use more resources (more power or more structure), but see Maxim #4.
 * Maxim #5: If you've ran out of time or budget (or interest), there's always the hidden sixth option:  shift control to the user.
 * Maxim #6:  One can always get arbitrarily close to 100% efficient.  Always.  But no one knows how long or how much money it will take to get there...  An engineer should aim for at least one 9 (90% or better), otherwise they're just enthusiasts of the art.
 * Maxim #7:  Any design that requires lubrication (beyond ~2psi or more than 108<sup>o</sup>F) is generally '''bad''' engineering, making easy choices that will betray the life of the machine.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Maxim #4.
