@@ -3,8 +3,8 @@
 * Maxim #3:  One can trade any energy-consumption problem into a structural-static problem or ''vice versa''.  Each of these should be considered equal constraints/solutions.  Further, one can lower the usage of one arbitrarily low (but not to 0) by increasing the other.  If you have no limit on time, you can often get nature to do the work with 0 energy consumed.
 * Maxim #4:  Any mechanical science challenge can be met with one of five solution-paths:
 *# A layer of ''indirection'' or ''dissolution'':  breaking down something into smaller pieces that connect to one another. (XX? a nail into a screw?) (XXExample:  you want to keep the strength of steel but you want the flexibility of leather:  ring mail).
-*# Adding ''encapsulation'' of function:  ''reducing'' the redundancy of the design or turning a linear problem into a rotational one, for example.
-*# Different or purer ''material''
+*#''Encapsulation'' of function:  ''reducing'' the redundancy of the design or turning a linear problem (using space) into a rotational one (using time), for example.
+*# Different ''material''
 *# Greater ''precision'''
 *# As a last resort, use more resources (more power or more structure), but see Maxim #4.
 * Maxim #5: If you've ran out of time or budget (or interest), there's always the hidden sixth option:  shift control to the user.
