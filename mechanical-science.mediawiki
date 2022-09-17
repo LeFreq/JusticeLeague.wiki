@@ -21,3 +21,5 @@
 * Stay pure.  The test of your skills is how little you depend on other disciplines to do your bidding:  electrical, chemical, or otherwise to buffer your lack of mechanical engineering.
 ----
 See also:  [[mechanical science 2]].
+----
+Like computer science can trade space for time, so can mechanical science.
