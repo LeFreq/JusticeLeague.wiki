@@ -4,7 +4,7 @@ Since most every ''good'' design in mechanical engineering requires a bit of arc
 
 * Maxim #1: No matter what the problem or challenge, unless it involves generating light, there is ''always'' a mechanical solution to it. If you step into using wire and magnets, you've stepped away from mechanical science and into electrical engineering.  If you've stepped into using chemicals, beyond setting stuff on fire, you've moved to chemical engineering.  As for mechanically generating light, the best you can hope for is striking objects together like cavemen. 
 * Maxim #2:  There is always a ''elegant'' solution to any mechanical science problem, if you look for it.  The elegant solution is all of the following: '''efficient''' (work output approx= energy input), '''precise''' (getting to the core of the exchange between motion vs. statics), '''minimal''' (simple, low material use), and '''correct''' (does the specified job).  
-* Maxim #3:  One can trade any energy-consumption problem into a structural-static problem or ''vice versa''.  Each of these should be considered equal constraints/solutions.  Further, one can lower the usage of one arbitrarily low (but not 0) by increasing the other.  If you have no time constraint on ''when'' it gets done, you can often get nature to do the work with 0 energy consumed.
+* Maxim #3:  One can trade any energy-use problem into a structural-static problem or ''vice versa''.  Each of these should be considered equal constraints/solutions.  Further, one can lower the usage of one arbitrarily low (but not 0) by increasing the other.  If you have no time constraint on ''when'' it gets done, you can often get nature to do the work with 0 energy consumed. (XXExample:  if you don't want to change your rolling logs so often transporting that heavy rock, add a larger diameter '''structure''' on both ends and it can roll at 1/10th the speed rather than 1/2.)
 * Maxim #4:  Any mechanical science challenge can be met with one of five solution-paths:
 *# A layer of ''indirection'' or ''dissolution'':  breaking down something into smaller pieces that connect to one another. (XX? a nail into a screw?) (XXExample:  you want to keep the strength of steel but you want the flexibility of leather:  ring mail).
 *# Adding ''encapsulation'' of function:  ''reducing'' the redundancy of the design or turning a linear problem into a rotational one.
@@ -17,7 +17,7 @@ Since most every ''good'' design in mechanical engineering requires a bit of arc
 * Maxim #8:  Design deficiencies are heralded by one of 4 measurable factors:
 *# visual or audible "noise" (Examples: excess mass/movements, squeaks, clatter/knocks, pings, loud exhaust)
 *# vibrations or turbulence (solutoin #6:  symmeteries :  counterbalances, rifling of exhaust ports)
-*# heat or light (solution #7: better transmormation/interface between energy->structure; i.e. delivery of fuel source or less friction of moving surfaces)
+*# heat or light (solution #7: better transformation/interface between energy->structure; i.e. delivery of power source (fuel or human) or less friction of moving surfaces)
 *# odors, waste products (smoke, unburned hydrocarbons; solution #8: better direction of energy during use)
 * Maxim #9:  Finally, master your tools or they will master you.  People get hurt by machines when they don't understand them well.  An engineer should try to understand everything they use and continually stay on top of their field.
 
