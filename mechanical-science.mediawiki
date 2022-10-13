@@ -1,3 +1,5 @@
+TIBERIUS' GUIDE TO THE MECHANICAL SCIENCES
+
 * Maxim #1: No matter what the problem or challenge, unless it involves generating light, there is ''always'' a mechanical solution to it. If you step into using wire and magnets, you've stepped away from mechanical science and into electrical engineering.  If you've stepped into using chemicals, beyond setting stuff on fire, you've moved to chemical engineering.  As for mechanically generating light, the best you can hope for is striking objects together like cavemen.
 * Maxim #2:  There is always a ''elegant'' solution to any mechanical science problem, if you look for it.  The elegant solution is all of the following: '''efficient''' (work input nearly equal to work output), '''precise''' (getting to the precise boundary between motion and statics), '''minimal''' (simple, low material use), and '''correct''' (does the specified job).  
 * Maxim #3:  One can always get arbitrarily close to 100% efficient.  Always.  But no one knows how long or how much money it will take to get there...  An engineer should aim for at least one 9 (90% or better), otherwise they're just enthusiasts of the art.
