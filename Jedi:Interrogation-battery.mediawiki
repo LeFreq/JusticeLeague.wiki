@@ -13,3 +13,10 @@ Not really a battery, as there's only 10 questions, but..
 # (META or corruption check) Did you know of any of these questions before you sat down with me today?
 
 This is the test.  There are no definitive answers. 
+
+----
+Fight Club:
+* Is there anything about me that offends or upsets you about me?
+* What's your greatest goal in life?
+
+If they answer these successfully, they can be told about FC.
