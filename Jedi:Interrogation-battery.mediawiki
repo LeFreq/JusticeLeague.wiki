@@ -6,7 +6,7 @@ Not really a battery, as there's only 10 questions, but..
 # (CON motivation) Why are you here?
 # (PTY piety) What are you experiences with GOD, the Force, or the [[Spirit|transcendental]]?
 # (STR attitude) Why do you want to be a Jedi/interested in Jedi?
-# (WIS moral response) You're outside and see a turtle on its back, legs wrestling in the air unable to right itself.  What is your response?
+# (WIS moral response) You're outside and see a turtle on its back, legs wrestling in the air unable to right itself.  What is your response?  OR you see a small mammal stuck in a trap that has a sign clearly indicating not to disturb the trap.  Do you free the animal if you are physically able?
 # (ASM+DEX kinesthetic test) Hold out your hands, look down, look right (do they follow your or theirs), look up
 # (PER memory). Behind you are ... when you walked in, what is it  doing?  Describe what you observe.
 # (CHR appearance, self-care); what did they wear, is it how they are usually attired? (Might not need to ask:  derive from motions.)
