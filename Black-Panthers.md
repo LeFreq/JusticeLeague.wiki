@@ -1,0 +1,13 @@
+Black Panther Creed:
+* I will stand up for what is right, unless I am not able to stand.
+* I will look into the eyes of any person who wants to treat me as inferior.
+* I will protect all that is sacred that came before me.
+* I wlll respect the female as equal and protect her.
+
+Not:
+* Drugs for white people
+* Mercedes Benz
+* Football/Basketball/etc. paraphernalia
+* That green energy (money).
+
+That's a start.  You might be able to jump start the process and go with the [[PLAN]].
