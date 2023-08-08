@@ -10,4 +10,13 @@ Not:
 * Football/Basketball/etc. paraphernalia
 * That green energy (money).
 
+You will:
+* Decry oil and fossil fuels bleeding the planet for energy.
+* Cities that aren't made for people, but for money.
+* Ensure that simple things are simple.  Food and basic shelter.
+* 
+
+
 That's a start.  You might be able to jump start the process and go with the [[PLAN]].
+
+This is White Panther, over and out.
