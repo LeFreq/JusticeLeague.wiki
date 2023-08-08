@@ -16,7 +16,7 @@ You will:
 * Ensure that simple things are simple.  Food and basic shelter.
 * 
 
-
+You do this until these white people's cities are sparkling gemstones that are worthy of Earth and smiling, happy people are walking the Earth, holding hands.
 That's a start.  You might be able to jump start the process and go with the [[PLAN]].
 
 This is White Panther, over and out.
