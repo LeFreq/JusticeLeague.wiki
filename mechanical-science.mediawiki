@@ -14,7 +14,7 @@ TIBERIUS' GUIDE TO THE MECHANICAL SCIENCES
 *# Greater ''precision''':  refine your technique
 *# +1: Ask the user to intervene.
 *# -1: As a last resort, use more resources (more power or more order), but see the maxim #4.
-* Maxim #5:  One can trade any energy-consumption (time) problem into a structural-static (space) problem or ''vice versa''.  Each of these should be considered equal constraints/solutions.  Further, one can lower the usage of one arbitrarily low (but not to 0) by increasing the other.  If you have no limit on these, you can often get nature to do the work with zero added energy or structure.
+* Maxim #5:  One can trade any energy-consumption problem into a structural-static problem or ''vice versa''.  Each of these should be considered equal constraints/solutions, which means there are always 2 equivalent solutions to any problem, one optimizing energy use, the other optimizing use of space or mass.  Further, one can lower the usage of either arbitrarily low (not to 0) by increasing the other.  If you have no limit on these, you can often get nature to do the work with zero added energy ''or'' structure, like turning a mountainous region into a flat plain.
 * Maxim #6:  Any design that requires lubrication (beyond ~2psi or oil temp > 108<sup>o</sup>F) is generally '''bad''' engineering, making easy choices that will betray the machine.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Maxim #4.
 * Maxim #7:  Design deficiencies are heralded by:
 *# noise (squeaks, clatter/knocks, pings, loud exhaust)
