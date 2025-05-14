@@ -15,7 +15,9 @@ Example pastimes-industry:
 * computer programming
 * architecture
 * drawing
-* teaching an apprentice
+* teaching an apprentice\
+
+The perfect pastime, exercises both body mind, spirit.
 
 ..but not:
 * [[Jedi:talking|barbershop quartets]] or mindless entertainment:  
