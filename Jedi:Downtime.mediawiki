@@ -11,7 +11,7 @@ Example pastimes-industry:
 * geometrical engineering (from kites to 3d modelling);  
 * politics as science
 * reading
-* tuning engines
+* tuning engine designs
 * computer programming
 * architecture
 * drawing
