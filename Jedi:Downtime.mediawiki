@@ -15,9 +15,10 @@ Example pastimes-industry:
 * computer programming
 * architecture
 * drawing
-* teaching an apprentice\
+* teaching an apprentice
+*curating wiki content
 
-The perfect pastime, exercises both body mind, spirit.
+The perfect pastime exercises both body, mind, and spirit.
 
 ..but not:
 * [[Jedi:talking|barbershop quartets]] or mindless entertainment:  
